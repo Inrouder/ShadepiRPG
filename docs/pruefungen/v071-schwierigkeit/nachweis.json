@@ -1,0 +1,118 @@
+{
+  "version": "0.71.0",
+  "author": "CodexAI",
+  "base_commit": "19fd12c332f2850375ee44fb74ef8d1ab21e47a8",
+  "default_difficulty": "Mittel / Medium",
+  "levels": [
+    "Leicht / Easy",
+    "Mittel / Medium",
+    "Schwer / Hard"
+  ],
+  "tests": {
+    "difficulty_headless": "107 checks, 0 failures",
+    "difficulty_native_x11": "107 checks, 0 failures",
+    "display_regression": "74 checks, 0 failures",
+    "localization_regression": "152 checks, 0 failures",
+    "terminal_puzzles": "67 checks, 0 failures",
+    "ice_boss": "41 checks, 0 failures",
+    "main_regression": "386 checks, 0 failures",
+    "legacy_memory": "79 checks, 0 failures",
+    "sacrifice_memory": "69 checks, 0 failures",
+    "localization_audit": "2327 checks, 0 failures; 1076 catalog messages"
+  },
+  "profiles": {
+    "damage_received": [
+      0.65,
+      1.0,
+      1.35
+    ],
+    "damage_dealt": [
+      1.25,
+      1.0,
+      0.85
+    ],
+    "enemy_and_ice_tempo": [
+      0.85,
+      1.0,
+      1.15
+    ],
+    "decoder_attempts": [
+      6,
+      4,
+      3
+    ],
+    "jumper_attempts": [
+      5,
+      3,
+      2
+    ],
+    "filter_tolerance": [
+      6,
+      4,
+      2
+    ],
+    "extra_matrix_buffer": [
+      1,
+      0,
+      0
+    ]
+  },
+  "preserved_contracts": [
+    "Medium retains original damage and enemy/CPU timings.",
+    "Story health floors, Jackal half-health handoff, three-hit Raven extraction.",
+    "ICE: 8 integrity, 7 volleys, maximum 2 core points per opening.",
+    "Memory II remains a 45-second survival encounter.",
+    "Co-op shares the authoritative host simulation.",
+    "Human Arcade duels retain original fighter stats and damage.",
+    "Checkpoint/save/protocol shapes unchanged; preference stored separately."
+  ],
+  "native_captures": [
+    {
+      "path": "docs/previews/difficulty-easy-de-v071.png",
+      "native_size": [
+        1280,
+        720
+      ],
+      "sha256": "d8ee488bc3ef52c3fcd94cbde95a1136bdf7a726f8daea0dddedbb0f440ba837"
+    },
+    {
+      "path": "docs/previews/difficulty-hard-en-v071.png",
+      "native_size": [
+        1280,
+        720
+      ],
+      "sha256": "09e67b02fdbb5a8ac3bb12d6ef8998a1e0f804a408c50e1479a784a917368c0f"
+    },
+    {
+      "path": "docs/previews/difficulty-list-de-v071.png",
+      "native_size": [
+        1280,
+        720
+      ],
+      "sha256": "1ba83276c0334236a96ee27dbddb728923d962003c30aa32b69c1956d0dcdfa7"
+    },
+    {
+      "path": "docs/previews/difficulty-medium-de-v071.png",
+      "native_size": [
+        1280,
+        720
+      ],
+      "sha256": "e79db36d079a01f627045693f62554a87367b8f20391bfdbb551168db91902b0"
+    },
+    {
+      "path": "docs/previews/difficulty-repair-hard-en-v071.png",
+      "native_size": [
+        1280,
+        720
+      ],
+      "sha256": "5681bdd18784301ddb05302e840b65f97b67a0ef5fa3157f5de6d05391da9f59"
+    }
+  ],
+  "original_graphics_changed": false,
+  "release_created": false,
+  "limitations": [
+    "Controller tests inject real Godot viewport events; no physical controller or Android device was used.",
+    "Native rendering inspected on Linux X11/Mesa; no physical Windows/macOS/mobile playthrough claimed.",
+    "Balance factors verified by deterministic tests; extensive player playtesting can refine the profiles later."
+  ]
+}

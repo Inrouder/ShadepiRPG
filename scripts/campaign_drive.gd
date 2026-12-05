@@ -408,14 +408,14 @@ func _process(delta: float) -> void :
 		bullets[i].y += 490 * delta
 		if bullets[i].y >= REAR_Y - 19:
 			if absf(bullets[i].x - boss_x) < 30:
-				armour -= 10 if hack > 0 else 5
+				armour -= GameDifficulty.dealt(10 if hack > 0 else 5)
 				impact(Vector2(bullets[i].x, REAR_Y - 19))
 			bullets.remove_at(i)
 	if grenade != Vector2.ZERO:
 		grenade.y += 288 * delta
 		if grenade.y >= REAR_Y - 15:
 			if absf(grenade.x - boss_x) < 44:
-				armour -= 33
+				armour -= GameDifficulty.dealt(33)
 				world.sound("hit")
 			impact(grenade, true)
 			grenade = Vector2.ZERO
@@ -453,7 +453,7 @@ func _hit(amount: int) -> void :
 		return
 	if hurt > 0.0:
 		return
-	health -= amount
+	health -= GameDifficulty.received(amount)
 	velocity_x += -100.0 if x > 320.0 else 100.0
 	shake = 3.0
 	impact(Vector2(x, FLIGHT_Y if flight else bike_y))
@@ -925,14 +925,14 @@ func _advance_bike_world(delta: float) -> void:
 		bullets[i].y += 490 * delta
 		if bullets[i].y >= car_y - 19:
 			if absf(bullets[i].x - boss_x) < 30:
-				armour -= 10 if hack > 0 else 5
+				armour -= GameDifficulty.dealt(10 if hack > 0 else 5)
 				impact(Vector2(bullets[i].x, car_y - 19))
 			bullets.remove_at(i)
 	if grenade != Vector2.ZERO:
 		grenade.y += 288 * delta
 		if grenade.y >= car_y - 15:
 			if absf(grenade.x - boss_x) < 44:
-				armour -= 33
+				armour -= GameDifficulty.dealt(33)
 				world.sound("hit")
 			impact(grenade, true)
 			grenade = Vector2.ZERO
@@ -966,7 +966,7 @@ func _advance_bike_world(delta: float) -> void:
 					_smoke(item.p + Vector2(rng.randf_range(-8, 8), -4))
 				if absf(item.p.x - boss_x) < 46.0 and absf(item.p.y - (car_y - 30.0)) < 14.0:
 					car_smash(item.p, "wreck")
-					armour -= 6
+					armour -= GameDifficulty.dealt(6)
 					_callout("WAGEN RAMMT WRACK")
 					objects.remove_at(i)
 					continue
@@ -989,7 +989,7 @@ func _advance_bike_world(delta: float) -> void:
 					objects.remove_at(i)
 					continue
 				if absf(item.p.x - boss_x) < 40.0 and absf(item.p.y - car_y) < 20.0:
-					armour -= 8
+					armour -= GameDifficulty.dealt(8)
 					impact(item.p, true)
 					_callout("MINE TRIFFT DEN WAGEN")
 					objects.remove_at(i)
@@ -1028,7 +1028,7 @@ func _advance_bike_world(delta: float) -> void:
 				drone.p.x = move_toward(drone.p.x, boss_x, 150.0 * delta)
 				if drone.p.y >= car_y - 10.0:
 					if absf(drone.p.x - boss_x) < 52.0:
-						armour -= 18
+						armour -= GameDifficulty.dealt(18)
 						_callout("DROHNE TRIFFT DEN WAGEN!")
 					impact(drone.p, true)
 					drones.remove_at(i)

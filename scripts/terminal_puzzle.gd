@@ -33,6 +33,8 @@ var capacity := 4
 var cursor := -1
 var column_turn := true
 var attempts := 4
+var max_attempts := 4
+var filter_tolerance := 4
 var secret := "SIGNAL"
 var filter := 0
 var filter_target := 64
@@ -83,6 +85,12 @@ func _init(id: String = "jackal") -> void:
 		signal_target = [4, 2, 3]
 	elif kind == "jumper":
 		attempts = 3
+	# Snapshot the chosen budget for this connection; retry opens a new connection.
+	var balance := GameDifficulty.profile()
+	max_attempts = int(balance.jumper if kind == "jumper" else balance.decoder)
+	attempts = max_attempts
+	filter_tolerance = int(balance.filter)
+	if kind == "matrix": capacity += int(balance.buffer)
 
 func available() -> bool:
 	return not solved and not failed
@@ -119,7 +127,7 @@ func select_hex(index: int) -> void:
 		status = "Nächster Wert: gleiche %s." % ("Spalte" if column_turn else "Zeile")
 
 func filter_locked() -> bool:
-	return absi(filter - filter_target) <= 4
+	return absi(filter - filter_target) <= filter_tolerance
 
 static func likeness(a: String, b: String) -> int:
 	var result := 0
@@ -149,7 +157,7 @@ func helper(name: String) -> void:
 		return
 	helpers.append(name)
 	if name == "reset":
-		attempts = 4
+		attempts = max_attempts
 		status = "<RESET> gefunden: Versuche wiederhergestellt."
 	else:
 		for i in WORDS.size():

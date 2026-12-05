@@ -252,6 +252,7 @@ func take_damage(amount: int, source: Vector2) -> void :
 		return
 	if invulnerable > 0.0 or health <= 0:
 		return
+	amount = GameDifficulty.received(amount)
 	cancel_charge()
 	health = maxi(health_floor, health - amount)
 	invulnerable = 0.8

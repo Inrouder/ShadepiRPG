@@ -4262,3 +4262,33 @@ msgstr "hard"
 #: scripts/start_menu_backdrop.gd
 msgid "IM SCHATTEN DES RABEN  ·  V%s"
 msgstr "IN THE RAVEN'S SHADOW  ·  V%s"
+
+msgid "Schwierigkeit"
+msgstr "Difficulty"
+
+msgid "Leicht"
+msgstr "Easy"
+
+msgid "Mittel"
+msgstr "Medium"
+
+msgid "Schwer"
+msgstr "Hard"
+
+msgid "Weniger Schaden, stärkere Treffer.\nRuhigere Gegner und mehr Hackversuche."
+msgstr "Less damage taken, stronger attacks.\nCalmer enemies and more hacking attempts."
+
+msgid "Die bisherige Spielbalance.\nNormale Treffer, Gegner und Hackversuche."
+msgstr "The original game balance.\nStandard damage, enemies and hacking attempts."
+
+msgid "Mehr Schaden, härtere Gegner.\nSchnellere Angriffe und weniger Hackversuche."
+msgstr "More damage taken, tougher enemies.\nFaster attacks and fewer hacking attempts."
+
+msgid "Schwierigkeit konnte nicht gespeichert werden."
+msgstr "Could not save difficulty preference."
+
+msgid "Versuche: %d"
+msgstr "Attempts: %d"
+
+msgid "1  Wähle für jeden Pin rechts einen Zielsteckplatz. Links / Rechts\n    wechselt die Belegung; der Pinname links ist der Ausgang.\n2  Kreuze TX und RX. GND bleibt GND, VCC bleibt VCC, DATA bleibt DATA.\n3  Wähle zwei Widerstände, deren Summe 120 Ohm ergibt.\n4  Verbindungen prüfen zeigt korrekte Pins als grüne LEDs.\n    Auch die Widerstandssumme muss stimmen. Bei 0 Versuchen\n    sperrt die Platine. Nach erfolgreicher Prüfung Übernehmen wählen."
+msgstr "1  Choose a target socket on the right for each pin. Left / Right\n    changes the assignment; the pin name on the left is the source.\n2  Cross TX and RX. GND stays GND, VCC stays VCC, DATA stays DATA.\n3  Choose two resistors whose values add up to 120 ohms.\n4  Check connections lights correct pins with green LEDs.\n    The resistor total must also match. At 0 attempts, the board locks.\n     After a successful check, select Apply."

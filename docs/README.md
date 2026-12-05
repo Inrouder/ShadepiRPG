@@ -1,5 +1,9 @@
 # Shadepi · Bilder, Filme und Dokumentation
 
+**Schwierigkeit v0.71.0 · CodexAI:** [Leicht, Mittel, Schwer – gespeicherte Wahl, Balance-Tabelle und native Bilder](schwierigkeit-v071.md).
+
+[![Drei Schwierigkeitsstufen in den gemeinsamen Optionen](previews/difficulty-list-de-v071.png)](schwierigkeit-v071.md)
+
 **Sprachen v0.70.0 · CodexAI:** [Englische Spieltexte, gespeicherte Sprachwahl und native Bilder](sprachen-v070.md).
 
 **Download v0.69.2 · CodexAI:** [Neueste Veröffentlichung](https://github.com/Inrouder/ShadepiRPG/releases/latest) · [Windows](https://github.com/Inrouder/ShadepiRPG/releases/download/v0.69.2/ShadepiRPG-Windows.zip) · [Linux](https://github.com/Inrouder/ShadepiRPG/releases/download/v0.69.2/ShadepiRPG-Linux.zip) · [Android-Test](https://github.com/Inrouder/ShadepiRPG/releases/download/v0.69.2/ShadepiRPG-Android-Test.apk) · [macOS Universal](https://github.com/Inrouder/ShadepiRPG/releases/download/v0.69.2/ShadepiRPG-macOS.zip) · [Godot-Projekt](https://github.com/Inrouder/ShadepiRPG/releases/download/v0.69.2/ShadepiRPG-Godot-Projekt.zip). [Release-Infos](releases/v0.69.2.md).
@@ -24,7 +28,7 @@
 
 [![Drake Gatnom · bestehende HQ-Spielpixel, Namenskarte v0.68.1](stilbibel/bilder/figur-heavy.png)](ordensnamen-v0681.md)
 
-**Stand v0.69.2 · CodexAI · 23. November 2026.** [Zur Repository-Startseite](../README.md) · [Spieleranleitung](../Spiel-README.md) · [Versionshinweise](../CHANGELOG.md).
+**Stand v0.71.0 · CodexAI · 5. Dezember 2026.** [Zur Repository-Startseite](../README.md) · [Spieleranleitung](../Spiel-README.md) · [Versionshinweise](../CHANGELOG.md).
 
 **[Fehlerkorrekturen und Release v0.67.1 · CodexAI](release-v0671.md)**: langsame Arcade-Bilder, neue CPU-Partie, Hintergrundpause und vollständige Plattform-Downloads.
 

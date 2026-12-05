@@ -1,5 +1,7 @@
 # Entwicklerwerkzeuge · v0.68.0 · CodexAI
 
+**Schwierigkeit v0.71.0 · CodexAI:** [Native Options-/Hack-Aufnahme](difficulty-v071/README.md), nur mit isolierten Nutzerdaten nach `/tmp`; keine Grafikgenerierung. `tests/difficulty.gd` prüft reale Treffer, alle Hackkontexte und Controller-Ereignisse.
+
 **Sprachen v0.70.0 · CodexAI:** [Katalogaudit und native UI-Galerie](localization/README.md). Audit nur lesend; Aufnahme ausschließlich mit isolierten Daten nach `/tmp`, keine Grafikgenerierung.
 
 **Windows-Release v0.69.2 · CodexAI:** [Template-Vorbereitung und Export](windows/README.md) bettet das neue Drachen-Icon und Versionsinfos vor dem PCK ein, ohne Wine. Fertige Ressourcen und PCK-Offset werden erneut geprüft; normale Presets im finally-Block wiederhergestellt.

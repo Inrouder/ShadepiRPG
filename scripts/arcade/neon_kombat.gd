@@ -675,9 +675,9 @@ func _cpu_controls(delta: float) -> Dictionary:
 	var gap: float=absf(foe.x-me.x)
 	cpu_plan.block=maxf(0,float(cpu_plan.block)-delta);cpu_think-=delta
 	if cpu_think<=0:
-		cpu_think=rng.randf_range(0.14,0.3);cpu_plan.dir=0.0
+		cpu_think=rng.randf_range(0.14,0.3)*float(GameDifficulty.profile().cpu_think);cpu_plan.dir=0.0
 		var threatened: bool=(MOVES.has(foe.state) and gap<115) or _incoming(1)
-		if threatened and rng.randf()<0.55:cpu_plan.block=rng.randf_range(0.2,0.4)
+		if threatened and rng.randf()<float(GameDifficulty.profile().cpu_block):cpu_plan.block=rng.randf_range(0.2,0.4)
 		elif foe.y< -20 and gap<115 and rng.randf()<0.5:
 			cpu_sequence.assign([6,2,3]);cpu_sequence_step=0;cpu_sequence_time=0;cpu_attack="b"
 		elif gap>float(me.data.reach)*REACH-4:

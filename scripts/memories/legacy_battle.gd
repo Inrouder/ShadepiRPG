@@ -47,7 +47,7 @@ func attack() -> void:
 		var target: PixelActor=world.tanks[i]
 		var offset: Vector2=target.position-player.position
 		if boss_health[i]<=0 or offset.length()>=124 or player.facing.dot(offset.normalized())<=0.15: continue
-		boss_health[i]=maxi(0,boss_health[i]-28)
+		boss_health[i]=maxi(0,boss_health[i]-GameDifficulty.dealt(28))
 		boss_stagger[i]+=26
 		hit_count+=1
 		world.effects.burst(target.weak_point(),Color("f0ffff"),10)

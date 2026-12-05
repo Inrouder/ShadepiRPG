@@ -237,7 +237,7 @@ func resolve_volley() -> void:
 
 func damage(amount: int) -> void:
 	if dead or invulnerable>0 or not running: return
-	health = maxi(0,health-amount)
+	health = maxi(0,health-GameDifficulty.received(amount))
 	invulnerable = 0.65
 	world.squad[0].flash_time = 0.2
 	world.effects.burst(world.squad[0].position,Color("ff6f86"),8)

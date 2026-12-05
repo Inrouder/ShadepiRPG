@@ -362,7 +362,7 @@ func _near_miss() -> void:
 func _hit(amount: int, text: String) -> void:
 	if world.admin_enabled("god_mode") or hurt > 0.0:
 		return
-	health -= amount
+	health -= GameDifficulty.received(amount)
 	hurt = 0.7
 	shake = 3.5
 	streak = 0
@@ -549,7 +549,7 @@ func _touch_down() -> void:
 		touchdown = "sehr hart"
 		cost = 14
 	if not world.admin_enabled("god_mode"):
-		health = maxi(1, health - cost)
+		health = maxi(1, health - GameDifficulty.received(cost))
 	_burst(shadow, Color("cfe7ff"), 20)
 	say("AUFGESETZT · %s" % touchdown.to_upper(), 1.8)
 	phase = "done"

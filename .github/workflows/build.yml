@@ -128,6 +128,12 @@ jobs:
           python3 tools/localization/audit.py
           XDG_DATA_HOME=/tmp/shadepi-language-ci godot --headless --script res://tests/localization.gd 2>&1 | tee /tmp/localization.log
           if grep -Eq 'SCRIPT ERROR|^ERROR:|FAIL:' /tmp/localization.log; then exit 1; fi
+      - name: Validate difficulty profiles, damage, puzzle budgets and controller selection
+        shell: bash
+        run: |
+          set -euo pipefail
+          XDG_DATA_HOME=/tmp/shadepi-difficulty-ci godot --headless --script res://tests/difficulty.gd 2>&1 | tee /tmp/difficulty.log
+          if grep -Eq 'SCRIPT ERROR|^ERROR:|FAIL:' /tmp/difficulty.log; then exit 1; fi
       - name: Validate visible HQ popup pixels on a virtual desktop
         shell: bash
         run: |

@@ -1,5 +1,12 @@
 # Versionshinweise
 
+## v0.71.0 – CodexAI: Leicht, Mittel und Schwer · 5. Dezember 2026
+
+- Gespeicherte Schwierigkeitswahl in den gemeinsamen Haupt-/Pausenoptionen; Deutsch/Englisch, Maus, Touch und Controller. Mittel entspricht der bisherigen Balance.
+- Angepasster Schaden für beide Helden, Gegner/Bosse, Fahrzeuge und Erinnerungskämpfe. Gegnererholung, ICE-Salven und Arcade-CPU auf drei Profile abgestimmt; menschliche Arcade-Duelle bleiben gleich.
+- Passwort-/Hardware-Versuche, Rauschfilter und leichter Matrixpuffer abgestimmt. Alle Hackkontexte bleiben auf jeder Stufe lösbar; RESET nutzt das gewählte Budget.
+- Story-Lebensuntergrenzen, Jackal-Übergabe, Ravens Drei-Treffer-Extraktion und acht ICE-Kernpunkte erhalten. [Werte, Bedienung und Prüfung](docs/schwierigkeit-v071.md).
+
 ## v0.70.0 – CodexAI: Deutsch / Englisch und gespeicherte Sprachwahl · 24. November 2026
 
 - Englisch als zweite Spielsprache: Kapitel 1–7, Erinnerungen, Ziele, Haupt-/Pausenmenü, Steuerungshinweise, Hacks/Handbuch, Arcade, Start-/Gesundheitshinweise, WLAN-Meldungen und Abspann.

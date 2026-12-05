@@ -42,7 +42,7 @@ func _process(delta: float) -> void:
 	if world.is_busy(): return
 	visual_elapsed += delta
 	elapsed += delta
-	phase_time += delta
+	phase_time += delta * GameDifficulty.enemy_tempo()
 	hit_cooldown = maxf(0, hit_cooldown - delta)
 	flash = maxf(0, flash - delta)
 	if phase in [Phase.AIM,Phase.FIRE]:
@@ -83,7 +83,7 @@ func _fire_volley() -> void:
 		orb.owner_boss = self
 		orb.position = position
 		orb.direction = aim.rotated(spread + (0.035 if volleys % 2 else -0.035))
-		orb.speed = 190.0 if health > 4 else 235.0
+		orb.speed = (190.0 if health > 4 else 235.0) * GameDifficulty.enemy_tempo()
 		world.actors.add_child(orb)
 		bolts.append(orb)
 	world.sound("electric", -0.12)

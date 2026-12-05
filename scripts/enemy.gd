@@ -58,7 +58,7 @@ func _physics_process(delta: float) -> void:
 	voice_cooldown = maxf(0, voice_cooldown - delta)
 	exposed = maxf(0.0, exposed - delta)
 	stun = maxf(0.0, stun - delta)
-	cooldown = maxf(0.0, cooldown - delta)
+	cooldown = maxf(0.0, cooldown - delta * GameDifficulty.enemy_tempo())
 	attack_visual_time = maxf(0.0, attack_visual_time - delta)
 	velocity = Vector2.ZERO
 	knock_velocity = knock_velocity.move_toward(Vector2.ZERO, 900.0 * delta)
@@ -149,7 +149,7 @@ func take_damage(base: int, source: Vector2 = Vector2.INF) -> void:
 		world.effects.burst(global_position, Color("efc788"), 7)
 		world.damage_number(global_position + Vector2(0, -48), "BLOCK")
 		return
-	var amount := health - min_health if world.admin_enabled("one_hit") else CombatRules.damage(base, exposed > 0.0)
+	var amount := health - min_health if world.admin_enabled("one_hit") else GameDifficulty.dealt(CombatRules.damage(base, exposed > 0.0))
 	amount = mini(amount, health - min_health)
 	health -= amount
 	if amount > 0: _voice("death" if health <= 0 else "hurt")

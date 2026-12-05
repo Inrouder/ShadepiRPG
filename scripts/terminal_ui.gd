@@ -20,6 +20,7 @@ var controls: Array[Control] = []
 var cells: Array[Button] = []
 var helper_buttons: Array[Button] = []
 var pin_labels: Array[Label] = []
+var attempt_label: Label
 var scope: Control
 var circuit: Control
 var sparks: Node2D
@@ -70,8 +71,8 @@ const GUIDES := {
 2  Kreuze TX und RX. GND bleibt GND, VCC bleibt VCC, DATA bleibt DATA.
 3  Wähle zwei Widerstände, deren Summe 120 Ohm ergibt.
 4  Verbindungen prüfen zeigt korrekte Pins als grüne LEDs.
-    Auch die Widerstandssumme muss stimmen. Drei Fehlversuche
-    sperren die Platine. Nach erfolgreicher Prüfung Übernehmen wählen."
+    Auch die Widerstandssumme muss stimmen. Bei 0 Versuchen
+    sperrt die Platine. Nach erfolgreicher Prüfung Übernehmen wählen."
 }
 
 func _ready() -> void:
@@ -149,6 +150,7 @@ func _option(items: Array, rect: Rect2, callback: Callable) -> OptionButton:
 
 func _build() -> void:
 	completion_focused = false
+	attempt_label = null
 	help_open = false
 	help_panel = null
 	held_direction = Vector2.ZERO
@@ -309,6 +311,7 @@ func _jumper() -> void:
 	_option(Puzzle.RESISTORS, Rect2(306, 202, 101, 27), func(i): puzzle.resistors[0] = i)
 	_option(Puzzle.RESISTORS, Rect2(418, 202, 101, 27), func(i): puzzle.resistors[1] = i)
 	_button("Verbindungen prüfen", Rect2(306, 237, 237, 27), func(): puzzle.check_wiring())
+	attempt_label = _label("", Rect2(546, 234, 72, 30), palette.muted, "ui", 16)
 
 func _process(delta: float) -> void:
 	if closed:
@@ -328,6 +331,7 @@ func _process(delta: float) -> void:
 
 func _refresh() -> void:
 	var focus := get_viewport().gui_get_focus_owner()
+	if attempt_label != null: attempt_label.text = "Versuche: %d" % puzzle.attempts
 	feedback.text = "PAUSE · Weiter mit Start oder Fortsetzen." if paused else puzzle.status
 	if puzzle.status == "Verbindung bereit.":
 		feedback.text = {"routing": "VORBEREITUNG · Leitungen drehen, A/B setzen, dann Datenfluss einschalten.", "signal": "ABGLEICH · Frequenz, Amplitude und Phase einstellen. Gold ist dein Ziel.", "jumper": "WARTUNG · Pins und Widerstände einstellen, dann Verbindungen prüfen."}.get(puzzle.kind, puzzle.status)
