@@ -1,5 +1,11 @@
 # Shadepi · Echos in Neon
 
+**Neu v0.72.0 · CodexAI:** Vollständige **Credits / Lizenzen** in den Optionen, MIT-/OFL-/CC0-Hinweise in den Exporten und ein gestaltetes **itch.io-Seitenpaket auf Deutsch und Englisch**. [Rechteprüfung mit offenen Punkten](docs/legal/README.md) · [Seitenpaket und Einrichtung](docs/itchio/README.md) · [Bilder und Prüfungen](docs/rechte-itchio-v072.md). Keine neue Spielveröffentlichung; die unten verlinkten Downloads bleiben v0.69.2.
+
+| Lizenztexte direkt im Spiel | itch.io-Seitenvorschau |
+| --- | --- |
+| [![Credits und vollständige Lizenzen](docs/previews/credits-licenses-v072.png)](docs/rechte-itchio-v072.md) | [![Gestaltete itch.io-Vorlage](docs/previews/itchio-page-v072.png)](docs/itchio/README.md) |
+
 **Neu v0.71.0 · CodexAI:** **Leicht, Mittel und Schwer** unter **Optionen → Schwierigkeit**. Gespeicherte Wahl für Kampf, Fahrzeuge, Hacks und Arcade-CPU; Mittel behält die bisherige Balance. [Werte, Bilder und Prüfung](docs/schwierigkeit-v071.md).
 
 [![Drei Schwierigkeitsstufen in den gemeinsamen Optionen](docs/previews/difficulty-list-de-v071.png)](docs/schwierigkeit-v071.md)
@@ -28,7 +34,7 @@
 
 [![Drake Gatnom · bestehende HQ-Spielpixel, Namenskarte v0.68.1](docs/stilbibel/bilder/figur-heavy.png)](docs/ordensnamen-v0681.md)
 
-**2D-Action-RPG · v0.71.0 · CodexAI · Godot 4.7.2 · Windows / Linux / macOS-Nachtrag / Android-Testfassung · Einzelspieler, Lokal- und WLAN-Remote-Koop**
+**2D-Action-RPG · v0.72.0 · CodexAI · Godot 4.7.2 · Windows / Linux / macOS-Nachtrag / Android-Testfassung · Einzelspieler, Lokal- und WLAN-Remote-Koop**
 
 Ein spielbares Cyberpunk-Abenteuer nach **„Shadepi – Im Schatten des Raben“** mit sieben Kapiteln, gemalten Spielwelten, illustrierten Sprites für Raven, Shadepi und die Gegner sowie zerstörbarer Umgebung.
 

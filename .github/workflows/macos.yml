@@ -87,6 +87,8 @@ jobs:
           with zipfile.ZipFile('output/ShadepiRPG-macOS.zip','a') as z:
               z.writestr('LIESMICH-macOS.txt',pathlib.Path('builder/tools/macos/LIESMICH-macOS.txt').read_text().replace('{{RELEASE_TAG}}',os.environ['RELEASE_TAG']))
               for name in ['GODOT-LICENSE.txt','GODOT-COPYRIGHT.txt']:z.write('game/docs/'+name,name)
+              for notice in sorted(pathlib.Path('game/legal').glob('*.txt')):
+                  z.write(notice,'licenses/'+notice.name)
           PY
           python3 builder/tools/macos/verify.py output/ShadepiRPG-macOS.zip "${RELEASE_TAG#v}" --output output/macos-verification.json
       - name: Native signature and packaged startup test

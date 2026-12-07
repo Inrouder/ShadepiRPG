@@ -8,7 +8,9 @@ const PAGES := [
  ["BILDGENERIERUNG", "ChatGPT · Gemini · Claude · Shadepi", ""],
  ["SPIELEENTWICKLUNG · UMSETZUNG", "Codex AI · Claude · Shadepi", ""],
  ["MUSIK", "Shadepi · Suno", ""],
- ["ENGINE · WEITERE QUELLEN", "Godot Engine", "Lizenz- und Audio-Nachweise: Spieldokumentation"],
+ ["ENGINE", "Godot Engine · MIT", "Godot contributors · Juan Linietsky · Ariel Manzur"],
+ ["SCHRIFTEN · SIL OFL 1.1", "ShadepiPixel / Jersey 10 · Silkscreen", "The Soft Type Project Authors · The Silkscreen Project Authors"],
+ ["TONQUELLEN · CC0 1.0", "Kenney · Pixel-boy / Sparklin Labs · qubodup", "Vollständige Hinweise: Optionen → Credits / Lizenzen"],
  ["DANKE FÜRS SPIELEN", "Der Orden lebt.", "Die gemeinsame Suche beginnt."]
 ]
 var screen: Control

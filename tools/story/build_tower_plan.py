@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""v0.48.0 · ClaudeHelper: hand-placed pixel hologram of the Arasaka tower plan.
+"""v0.48.0 · ClaudeHelper: hand-placed pixel hologram of the corporate tower plan.
 
 Builds assets/story/tower-plan.png: four 64x96 frames side by side.
 Frame 0 is the base hologram, frames 1-3 are additive highlight layers:

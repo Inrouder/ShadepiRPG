@@ -1,0 +1,39 @@
+SHADEPI · ECHOS IN NEON — Freeware / Nutzungsbedingungen
+v0.72.0 · CodexAI · 2026-12-07
+
+DEUTSCH
+Shadepi stellt dieses Spiel kostenlos zum Herunterladen und Spielen bereit.
+Die Erlaubnis umfasst das Installieren, private Spielen und eigene
+Sicherungskopien. Es wird keine Zahlung für diese Nutzung verlangt.
+
+Story, Figuren, Texte, Illustrationen, Musik und projektspezifische Inhalte
+werden dadurch nicht gemeinfrei und nicht pauschal Open Source. Soweit an
+diesen Inhalten Rechte bestehen, bleiben sie ihren jeweiligen Rechteinhabern
+vorbehalten. Eine eigenständige Weiterverwertung, ein Verkauf oder eine
+Übernahme der Inhalte in andere Projekte ist durch diesen Hinweis nicht
+gestattet. Für weitergehende Erlaubnisse bitte Shadepi kontaktieren.
+
+Die gesonderten Rechte an Godot, eingebundenen Bibliotheken, OFL-Schriften
+und CC0-Tonquellen bleiben von diesen Bedingungen unberührt. Ihre vollständigen
+Hinweise liegen diesem Spiel bei; zusätzliche Engine-Lizenztexte sind in
+Optionen → Credits / Lizenzen abrufbar.
+
+Das Spiel wird im vorhandenen Entwicklungsstand bereitgestellt. Zwingende
+gesetzliche Rechte werden durch diesen Hinweis nicht eingeschränkt.
+
+ENGLISH
+Shadepi provides this game free of charge to download and play. Permission
+includes installation, private play and personal backup copies.
+
+This does not put the story, characters, text, artwork, music or project-specific
+content in the public domain or under a blanket open-source license. Where
+rights exist, they remain with their respective holders. This notice does not
+permit separate reuse, sale or incorporation of these materials into other
+projects. Contact Shadepi for additional permission.
+
+Separate licenses covering Godot, its libraries, OFL fonts and CC0 sound sources
+continue to apply without restriction. Full notices accompany the game;
+additional engine license texts are available under Options → Credits / Licenses.
+
+The game is supplied in its current development state. This notice does not
+restrict mandatory statutory rights.

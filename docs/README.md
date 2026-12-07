@@ -1,5 +1,11 @@
 # Shadepi · Bilder, Filme und Dokumentation
 
+**Rechte & itch.io · v0.72.0 · CodexAI:** [Lizenzprüfung und offene Markenpunkte](legal/README.md) · [Seitenpaket Deutsch/English](itchio/README.md) · [Arbeitsnachweis](rechte-itchio-v072.md).
+
+| Volltexte im Spiel | Produktseiten-Vorschau |
+| --- | --- |
+| [![Credits / Lizenzen](previews/credits-licenses-v072.png)](rechte-itchio-v072.md) | [![itch.io-Seitenvorlage](previews/itchio-page-v072.png)](itchio/README.md) |
+
 **Schwierigkeit v0.71.0 · CodexAI:** [Leicht, Mittel, Schwer – gespeicherte Wahl, Balance-Tabelle und native Bilder](schwierigkeit-v071.md).
 
 [![Drei Schwierigkeitsstufen in den gemeinsamen Optionen](previews/difficulty-list-de-v071.png)](schwierigkeit-v071.md)

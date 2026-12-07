@@ -1,5 +1,7 @@
 # Entwicklerwerkzeuge · v0.68.0 · CodexAI
 
+**Rechtewerkzeuge v0.72.0 · CodexAI:** `legal/audit.py` prüft Medieninventar/Lizenzkopien/Exportgrenzen; `--write-inventory` schreibt bewusst neue Fingerprints nach Herkunftsprüfung. `legal/package.py` kopiert Offline-Hinweise neben native Binaries. `legal/build_itch_bundle.py` erstellt das Seiten-/Prüfpaket ohne Spielbinaries. [Vertrag](../docs/legal/README.md).
+
 **Schwierigkeit v0.71.0 · CodexAI:** [Native Options-/Hack-Aufnahme](difficulty-v071/README.md), nur mit isolierten Nutzerdaten nach `/tmp`; keine Grafikgenerierung. `tests/difficulty.gd` prüft reale Treffer, alle Hackkontexte und Controller-Ereignisse.
 
 **Sprachen v0.70.0 · CodexAI:** [Katalogaudit und native UI-Galerie](localization/README.md). Audit nur lesend; Aufnahme ausschließlich mit isolierten Daten nach `/tmp`, keine Grafikgenerierung.

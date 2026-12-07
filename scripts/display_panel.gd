@@ -15,6 +15,9 @@ var output_label: Label
 var status_label: Label
 var close_button: Button
 var sheet: Panel
+var credits_button: Button
+var credits: Control
+var current_theme := "neon"
 
 func _ready() -> void:
 	settings = get_node("/root/DisplaySettings")
@@ -66,12 +69,21 @@ func _ready() -> void:
 	output_label = _text("", Vector2(18, 271), Vector2(304, 14), 14)
 	status_label = _text("", Vector2(18, 286), Vector2(304, 24), 12)
 	close_button = Button.new()
-	close_button.position = Vector2(18, 312)
-	close_button.size = Vector2(304, 27)
-	close_button.text = "Zurück · Esc / B"
+	close_button.position = Vector2(202, 312)
+	close_button.size = Vector2(120, 27)
+	close_button.text = "Zurück · B"
 	close_button.pressed.connect(dismiss)
 	close_button.focus_entered.connect(_sync)
 	sheet.add_child(close_button)
+	credits_button = Button.new()
+	credits_button.position = Vector2(18, 312)
+	credits_button.size = Vector2(178, 27)
+	credits_button.text = "Credits / Lizenzen"
+	credits_button.pressed.connect(func(): credits.present(current_theme))
+	sheet.add_child(credits_button)
+	credits = preload("res://scripts/credits_panel.gd").new()
+	add_child(credits)
+	credits.closed.connect(func(): credits_button.grab_focus())
 	settings.changed.connect(_sync)
 	hide()
 
@@ -96,12 +108,13 @@ func _select(y: int) -> OptionButton:
 	return select
 
 func present(theme: String) -> void:
+	current_theme = theme
 	sheet.add_theme_stylebox_override("panel", UiSkin.panel(theme))
 	var colors := UiSkin.colors(theme)
 	for child in sheet.get_children():
 		if child is Label:
 			UiSkin.style_label(child, colors.text, "ui", int(child.get_meta("option_font_size", 16)))
-	for button in [language_select, difficulty_select, quality_select, mode_select, resolution_select, scaling_select, close_button]:
+	for button in [language_select, difficulty_select, quality_select, mode_select, resolution_select, scaling_select, credits_button, close_button]:
 		UiSkin.apply_button(button, theme, 18)
 		if button is OptionButton:
 			var popup: PopupMenu = button.get_popup()
@@ -110,6 +123,8 @@ func present(theme: String) -> void:
 			popup.add_theme_font_override("font", UiSkin.font())
 			popup.add_theme_font_size_override("font_size", 20)
 			popup.add_theme_color_override("font_color", colors.text)
+	UiSkin.apply_button(credits_button, theme, 15)
+	UiSkin.apply_button(close_button, theme, 15)
 	_sync()
 	show()
 	if mode_select.disabled: language_select.grab_focus()
@@ -147,7 +162,7 @@ func _sync() -> void:
 		status_label.text = "Schwierigkeit konnte nicht gespeichert werden."
 	if languages.save_error != OK:
 		status_label.text = "Sprache konnte nicht gespeichert werden."
-	var controls: Array[Control] = [language_select, difficulty_select, quality_select, mode_select, scaling_select, close_button]
+	var controls: Array[Control] = [language_select, difficulty_select, quality_select, mode_select, scaling_select, credits_button, close_button]
 	if not resolution_select.disabled:
 		controls.insert(4, resolution_select)
 	if mode_select.disabled: controls.erase(mode_select)
@@ -162,13 +177,14 @@ func _sync() -> void:
 		controls[i].focus_neighbor_right = NodePath(".")
 
 func dismiss() -> void:
+	credits.hide()
 	for select in [language_select, difficulty_select, quality_select, mode_select, resolution_select, scaling_select]:
 		select.get_popup().hide()
 	hide()
 	closed.emit()
 
 func _input(event: InputEvent) -> void:
-	if not visible:
+	if not visible or credits.visible:
 		return
 	# Let a dropdown handle its own cancel before dismissing the options panel.
 	for select in [language_select, difficulty_select, quality_select, mode_select, resolution_select, scaling_select]:

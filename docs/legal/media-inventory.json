@@ -1,0 +1,2062 @@
+{
+  "schema": 1,
+  "version": "0.72.0",
+  "author": "CodexAI",
+  "date": "2026-12-07",
+  "scope": "All PNG/WebP/WAV/MP3/TTF/ICO source media in assets, including excluded references. Import derivatives, docs, tools and source archives are not independent art clearance.",
+  "legal_clearance": "NOT-CERTIFIED",
+  "entries": [
+    {
+      "path": "assets/arcade/cabinet-hq.png",
+      "sha256": "2b69d71da3a0821342ca64e1c7774d05cbf729aae1debe44c11498a54ea25526",
+      "bytes": 664611,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/arcade/cabinet.png",
+      "sha256": "c5dff34957918726eab4092bec024ba3c87fb5e63d318cf185d1451d55931496",
+      "bytes": 2063,
+      "export_filter": "excluded-reference",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/arcade/fighters/jackal.png",
+      "sha256": "3b50cd7242c8cb7b516ddcbe412e49bb5fc333d504315282d7a1d7c33458d9d4",
+      "bytes": 1323949,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/arcade/fighters/kenzo.png",
+      "sha256": "2ad6286ce10b2e0a90eb902154dcd65d3402d7360a3228bb0c3fe3a5d9ebf187",
+      "bytes": 1082808,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/arcade/fighters/punk-1.png",
+      "sha256": "e962cfe9c86c5ce6be8ea603e0768b11385e82b1feb8f83d0db41f3bbdaf6ec7",
+      "bytes": 1027378,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/arcade/fighters/punk-2.png",
+      "sha256": "d418258457bf96a4aff70ae12716ac1387ed19cbe8089405ba79707d5b5f7974",
+      "bytes": 929304,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/arcade/fighters/punk-3.png",
+      "sha256": "0345da112ea744e1d0878f2162bfacc4e1a3798104ef0ae279c2af3fce57072e",
+      "bytes": 1022580,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/arcade/fighters/punk-4.png",
+      "sha256": "0354e9bf60afe6997816c4423ee1c39a87ed9a22b096b02f7c11f688c847b578",
+      "bytes": 1101166,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/arcade/fighters/raven.png",
+      "sha256": "08545ee4e76fc8ca055a82a2515fe59f7d1f49b63af854d904c52a59250e1a05",
+      "bytes": 739321,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/arcade/fighters/shadepi.png",
+      "sha256": "72645ddbae14a31c7e51ca06d899adc9a02aec4981e8c8d9b50a0482c0a127a4",
+      "bytes": 1022276,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/arcade/fighters/shooter-violet.png",
+      "sha256": "4616165dbfed393dadbc034308f9bd1af07409564d2b71f8e92910b88341a2cd",
+      "bytes": 969253,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/arcade/fighters/shooter-visor.png",
+      "sha256": "d91afabfb64ca90a05a61e44c23ce71f1ac9cd41a5a091c06e65dfa2a7128d67",
+      "bytes": 896967,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/arcade/props-fx-hq.png",
+      "sha256": "35c42135758bd050ce4c091deea02c6ead52b12c5fbb343a0204ce427dc28926",
+      "bytes": 814826,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/arcade/sparks.png",
+      "sha256": "034b334f4b5a8c8faed92e48d865fb23fdc87c9ff3e4f75aa0781e5d6634519e",
+      "bytes": 1108,
+      "export_filter": "excluded-reference",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/arcade/stage-rooftop.webp",
+      "sha256": "597926fa15d997cb6040cccc5e9dd2e394c52cea882e8d38b8fecceafe5f7d15",
+      "bytes": 270200,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/audio/ambient_city.wav",
+      "sha256": "03d23fe8ee57cb7c9cb6a32d23467686f892ff532fc8bb79b21c1cf950901012",
+      "bytes": 529244,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "project-procedural-synthesis",
+      "evidence": "tools/ambient/generate_ambient.py"
+    },
+    {
+      "path": "assets/audio/ambient_lake.wav",
+      "sha256": "862d33368f16da0f4e34803d87cf976ac42ffa5779bfcd8b9b86c0a7c3fc4757",
+      "bytes": 529244,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "project-procedural-synthesis",
+      "evidence": "tools/ambient/generate_ambient.py"
+    },
+    {
+      "path": "assets/audio/ambient_net.wav",
+      "sha256": "8536192c0f3dba538253cd48fd89a392c6555da87dca827921cdf1932a1a38c9",
+      "bytes": 529244,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "project-procedural-synthesis",
+      "evidence": "tools/ambient/generate_ambient.py"
+    },
+    {
+      "path": "assets/audio/ambient_rain.wav",
+      "sha256": "f78334c4e61beba0159005b203e2f7b7f2cb5348ced5431adca22f51b1f8aa80",
+      "bytes": 529244,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "project-procedural-synthesis",
+      "evidence": "tools/ambient/generate_ambient.py"
+    },
+    {
+      "path": "assets/audio/ambient_vent.wav",
+      "sha256": "e3fefaf1c1bf9c700817135bced3fff549e675939cc5cd83820ff7695cc447e2",
+      "bytes": 529244,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "project-procedural-synthesis",
+      "evidence": "tools/ambient/generate_ambient.py"
+    },
+    {
+      "path": "assets/audio/calib_accept.wav",
+      "sha256": "a4dce7e6b7b60a93533b0bed9a37d73ae316bd67cfbe64aaae9b759289206265",
+      "bytes": 27884,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "project-procedural-synthesis",
+      "evidence": "tools/flight/generate_flight_audio.py"
+    },
+    {
+      "path": "assets/audio/calib_alarm.wav",
+      "sha256": "31b0df58936725b332afde10e5f503a048a1c5a19ccb22d319e1c2c5cc23a6b3",
+      "bytes": 33644,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "project-procedural-synthesis",
+      "evidence": "tools/flight/generate_flight_audio.py"
+    },
+    {
+      "path": "assets/audio/calib_error.wav",
+      "sha256": "97f1a6366dd26a58a49d1930549b67925a81e889bce117e90aa6122dd7aa69c8",
+      "bytes": 13484,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "project-procedural-synthesis",
+      "evidence": "tools/flight/generate_flight_audio.py"
+    },
+    {
+      "path": "assets/audio/calib_lock.wav",
+      "sha256": "ee98e75cef28f7f9e61620f15c0e75e176cccaea8447b20accaa08bf43010cbd",
+      "bytes": 11564,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "project-procedural-synthesis",
+      "evidence": "tools/flight/generate_flight_audio.py"
+    },
+    {
+      "path": "assets/audio/calib_tick.wav",
+      "sha256": "52fae9299549799383953dbd405b2735ebac4bc6cba97e1eaddadc3a69227fd4",
+      "bytes": 2444,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "project-procedural-synthesis",
+      "evidence": "tools/flight/generate_flight_audio.py"
+    },
+    {
+      "path": "assets/audio/drive_brake.wav",
+      "sha256": "c0c9b6d878ae742b0cd4b1ea289245360bd6ffc4cc73b509764d3af8f1e79e50",
+      "bytes": 43244,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "project-procedural-synthesis",
+      "evidence": "tools/flight/generate_flight_audio.py"
+    },
+    {
+      "path": "assets/audio/drive_engine_fail.wav",
+      "sha256": "2914e14f4288ca4e8edb96b4c1fed8d4f73f865ebcfa488723c88f378559d021",
+      "bytes": 55168,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "project-procedural-synthesis",
+      "evidence": "tools/generate_drive_audio.py"
+    },
+    {
+      "path": "assets/audio/drive_engine_restart.wav",
+      "sha256": "589d00a4889c5f60750a132b194957767aba3087a425dc152b01069a804c3f58",
+      "bytes": 57374,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "project-procedural-synthesis",
+      "evidence": "tools/generate_drive_audio.py"
+    },
+    {
+      "path": "assets/audio/drive_explosion.wav",
+      "sha256": "329ebe2e25ce232a8766d13644bd9293c470b6bbdf583a59dae16c567162fde5",
+      "bytes": 121258,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "declared-CC0-source-recordings",
+      "evidence": "legal/SOUND-SOURCES.txt and docs/legal/evidence/",
+      "transformation": "tools/audio/import_free_sfx.py",
+      "source_layers": [
+        [
+          "Free-SFX/Superpowers/western-fps-2d/explosion-1.opus",
+          1.0,
+          0.94
+        ],
+        [
+          "kenney-sci-fi-sounds-for-godot/addons/kenney sci-fi sounds/low_frequency_explosion_001.ogg",
+          0.8,
+          1.0
+        ]
+      ]
+    },
+    {
+      "path": "assets/audio/drive_knock.wav",
+      "sha256": "fd8edb3c579f4fdb3713b024ea926700c5f42752ee5e22c407b4da0ed19fc37b",
+      "bytes": 7982,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "project-procedural-synthesis",
+      "evidence": "tools/generate_drive_audio.py"
+    },
+    {
+      "path": "assets/audio/drive_laser.wav",
+      "sha256": "8ae0d24d1495e783bb5576a30ffe91b32ed99efdb70eef711f124a60b7c29e1a",
+      "bytes": 65628,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "declared-CC0-source-recordings",
+      "evidence": "legal/SOUND-SOURCES.txt and docs/legal/evidence/",
+      "transformation": "tools/audio/import_free_sfx.py",
+      "source_layers": [
+        [
+          "kenney-sci-fi-sounds-for-godot/addons/kenney sci-fi sounds/laser_large_002.ogg",
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "path": "assets/audio/drive_laser_warn.wav",
+      "sha256": "6fea66a1ec33e374cc65ba0a3f43fe8ed0bd09c4d17e5c007665809cd0251588",
+      "bytes": 33644,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "project-procedural-synthesis",
+      "evidence": "tools/flight/generate_flight_audio.py"
+    },
+    {
+      "path": "assets/audio/drive_near_miss.wav",
+      "sha256": "c6c0e257eac1f01078bf35ad4469c023d670a7f001b22244887416c2d65b7de5",
+      "bytes": 15404,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "project-procedural-synthesis",
+      "evidence": "tools/flight/generate_flight_audio.py"
+    },
+    {
+      "path": "assets/audio/drive_roll.wav",
+      "sha256": "2b95d798db411e282a6912507fec27a23fa5fada09423f62ac5b9ba4688f2ac2",
+      "bytes": 26444,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "project-procedural-synthesis",
+      "evidence": "tools/flight/generate_flight_audio.py"
+    },
+    {
+      "path": "assets/audio/drive_shot.wav",
+      "sha256": "d3128e0a897a04d7f43647deac035564c17a2e2a9901ccfc55adb38e69d576e8",
+      "bytes": 35324,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "declared-CC0-source-recordings",
+      "evidence": "legal/SOUND-SOURCES.txt and docs/legal/evidence/",
+      "transformation": "tools/audio/import_free_sfx.py",
+      "source_layers": [
+        [
+          "Free-SFX/Superpowers/western-fps-2d/gun-3.opus",
+          1.0,
+          1.08
+        ]
+      ]
+    },
+    {
+      "path": "assets/audio/drive_touchdown.wav",
+      "sha256": "fca982ffedd3bb736fbe11781d1b19b4b694913d4d16352bdc947e091f9603c2",
+      "bytes": 33644,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "project-procedural-synthesis",
+      "evidence": "tools/flight/generate_flight_audio.py"
+    },
+    {
+      "path": "assets/audio/electric.wav",
+      "sha256": "c074a26833ffd4aa03035472b77b1a9f9956d688d97def1445aed81eef90304c",
+      "bytes": 16844,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "project-procedural-synthesis",
+      "evidence": "tools/generate_combat_audio.py"
+    },
+    {
+      "path": "assets/audio/enemy_attack_0.wav",
+      "sha256": "5cde171a40c680510c7e4ad3f4e8a6ea8df84b578973465071d1f2cf0bb160a4",
+      "bytes": 30026,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "declared-CC0-source-recordings",
+      "evidence": "legal/SOUND-SOURCES.txt and docs/legal/evidence/",
+      "transformation": "tools/audio/import_free_sfx.py",
+      "source_layers": [
+        [
+          "atomcut-library/packs/opengameart-15-vocal-male-strainhurtpainjump-sounds/audio/slightscream-11.m4a",
+          1.0,
+          0.96
+        ]
+      ]
+    },
+    {
+      "path": "assets/audio/enemy_attack_1.wav",
+      "sha256": "80b60f2d6450805fdc91569e02975d2a2791749f81fcdddee373777d6962b449",
+      "bytes": 36344,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "declared-CC0-source-recordings",
+      "evidence": "legal/SOUND-SOURCES.txt and docs/legal/evidence/",
+      "transformation": "tools/audio/import_free_sfx.py",
+      "source_layers": [
+        [
+          "atomcut-library/packs/opengameart-15-vocal-male-strainhurtpainjump-sounds/audio/slightscream-02.m4a",
+          1.0,
+          0.92
+        ]
+      ]
+    },
+    {
+      "path": "assets/audio/enemy_death_0.wav",
+      "sha256": "183543099c970414098f45148eb89cac2e3a25c599b95e77ad2dcb207904c608",
+      "bytes": 72830,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "declared-CC0-source-recordings",
+      "evidence": "legal/SOUND-SOURCES.txt and docs/legal/evidence/",
+      "transformation": "tools/audio/import_free_sfx.py",
+      "source_layers": [
+        [
+          "atomcut-library/packs/opengameart-15-vocal-male-strainhurtpainjump-sounds/audio/slightscream-10.m4a",
+          1.0,
+          0.88
+        ]
+      ]
+    },
+    {
+      "path": "assets/audio/enemy_death_1.wav",
+      "sha256": "1e4fb88f2cc065dfb4d8252aa0e9b474f0597ae844e6a2a953912af95a352779",
+      "bytes": 80874,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "declared-CC0-source-recordings",
+      "evidence": "legal/SOUND-SOURCES.txt and docs/legal/evidence/",
+      "transformation": "tools/audio/import_free_sfx.py",
+      "source_layers": [
+        [
+          "atomcut-library/packs/opengameart-15-vocal-male-strainhurtpainjump-sounds/audio/slightscream-15.m4a",
+          1.0,
+          0.86
+        ]
+      ]
+    },
+    {
+      "path": "assets/audio/enemy_death_2.wav",
+      "sha256": "ddcc5e0705604eefa2e82ac54ea63e5f670c58a008c68a096d9b8a927f5cbbaa",
+      "bytes": 71356,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "declared-CC0-source-recordings",
+      "evidence": "legal/SOUND-SOURCES.txt and docs/legal/evidence/",
+      "transformation": "tools/audio/import_free_sfx.py",
+      "source_layers": [
+        [
+          "atomcut-library/packs/opengameart-15-vocal-male-strainhurtpainjump-sounds/audio/slightscream-05.m4a",
+          1.0,
+          0.84
+        ]
+      ]
+    },
+    {
+      "path": "assets/audio/enemy_hurt_0.wav",
+      "sha256": "049c521db1ead725e72b63fe220ee08b09b245d7e019d8c72c1dcfc081bfc3db",
+      "bytes": 33056,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "declared-CC0-source-recordings",
+      "evidence": "legal/SOUND-SOURCES.txt and docs/legal/evidence/",
+      "transformation": "tools/audio/import_free_sfx.py",
+      "source_layers": [
+        [
+          "atomcut-library/packs/opengameart-15-vocal-male-strainhurtpainjump-sounds/audio/slightscream-12.m4a",
+          1.0,
+          0.97
+        ]
+      ]
+    },
+    {
+      "path": "assets/audio/enemy_hurt_1.wav",
+      "sha256": "50cb28f4d1b54e21ea1753aec32a0b21c3f3d7016987545095c6587d8813dcca",
+      "bytes": 38730,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "declared-CC0-source-recordings",
+      "evidence": "legal/SOUND-SOURCES.txt and docs/legal/evidence/",
+      "transformation": "tools/audio/import_free_sfx.py",
+      "source_layers": [
+        [
+          "atomcut-library/packs/opengameart-15-vocal-male-strainhurtpainjump-sounds/audio/slightscream-08.m4a",
+          1.0,
+          0.94
+        ]
+      ]
+    },
+    {
+      "path": "assets/audio/enemy_hurt_2.wav",
+      "sha256": "d61abc350cb6c3b476a0c0b667f3d4e56a5077a7c0892cf9cbebc24cc4e0ad40",
+      "bytes": 38980,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "declared-CC0-source-recordings",
+      "evidence": "legal/SOUND-SOURCES.txt and docs/legal/evidence/",
+      "transformation": "tools/audio/import_free_sfx.py",
+      "source_layers": [
+        [
+          "atomcut-library/packs/opengameart-15-vocal-male-strainhurtpainjump-sounds/audio/slightscream-01.m4a",
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "path": "assets/audio/hack.wav",
+      "sha256": "2b9e890eb1f2ab1673790118fc630204409892265ad72bf6948c2b29ba81687f",
+      "bytes": 22094,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "project-procedural-synthesis",
+      "evidence": "tools/generate_assets.cjs"
+    },
+    {
+      "path": "assets/audio/hit.wav",
+      "sha256": "8e64b5d2f7f680470db185582ccf29a95e586f5ac1e572a3cdafee7b9e532565",
+      "bytes": 35324,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "declared-CC0-source-recordings",
+      "evidence": "legal/SOUND-SOURCES.txt and docs/legal/evidence/",
+      "transformation": "tools/audio/import_free_sfx.py",
+      "source_layers": [
+        [
+          "kenney-impact-sounds-for-godot/addons/kenney impact sounds/impact_punch_heavy_001.ogg",
+          1.0,
+          1.0
+        ],
+        [
+          "Free-SFX/Superpowers/western-fps-2d/impact-1.opus",
+          0.5,
+          1.0
+        ]
+      ]
+    },
+    {
+      "path": "assets/audio/legacy_aura.wav",
+      "sha256": "1ad7ecad699b4a0a8f441afadfabb1f0445af6ce279f10a6f4b1a3be77365cea",
+      "bytes": 88244,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "project-procedural-synthesis",
+      "evidence": "tools/generate_legacy_audio.py"
+    },
+    {
+      "path": "assets/audio/legacy_transfer.wav",
+      "sha256": "d11028bbf7677c59be884b26d8083ad41b086326fba08769bc3b2fe36e83d3ea",
+      "bytes": 97064,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "project-procedural-synthesis",
+      "evidence": "tools/generate_legacy_audio.py"
+    },
+    {
+      "path": "assets/audio/neon-loop.wav",
+      "sha256": "099597fd5951cac7529048eddb51389b31b8125e7bd067553d4db21da3aea272",
+      "bytes": 705644,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "project-procedural-synthesis",
+      "evidence": "tools/generate_assets.cjs"
+    },
+    {
+      "path": "assets/audio/pistol.wav",
+      "sha256": "1ead5a9dea4273f6dc40c51320162df3ac356f50deec16a7bcd2ab78a2dbc133",
+      "bytes": 26860,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "declared-CC0-source-recordings",
+      "evidence": "legal/SOUND-SOURCES.txt and docs/legal/evidence/",
+      "transformation": "tools/audio/import_free_sfx.py",
+      "source_layers": [
+        [
+          "Free-SFX/Superpowers/western-fps-2d/gun-5.opus",
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "path": "assets/audio/prop_blast.wav",
+      "sha256": "9fa462421376a2285a8a4abf41283457c8fba321eab10699a3a9769bbddccd2e",
+      "bytes": 132344,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "declared-CC0-source-recordings",
+      "evidence": "legal/SOUND-SOURCES.txt and docs/legal/evidence/",
+      "transformation": "tools/audio/import_free_sfx.py",
+      "source_layers": [
+        [
+          "Free-SFX/Superpowers/western-fps-2d/explosion-2.opus",
+          1.0,
+          1.0
+        ],
+        [
+          "kenney-sci-fi-sounds-for-godot/addons/kenney sci-fi sounds/low_frequency_explosion_000.ogg",
+          0.7,
+          1.0
+        ]
+      ]
+    },
+    {
+      "path": "assets/audio/prop_hit.wav",
+      "sha256": "9d0fd00cc8536d2797663f4de400e49e6d580cf5aadb6634504500ea65ab5365",
+      "bytes": 30912,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "declared-CC0-source-recordings",
+      "evidence": "legal/SOUND-SOURCES.txt and docs/legal/evidence/",
+      "transformation": "tools/audio/import_free_sfx.py",
+      "source_layers": [
+        [
+          "kenney-impact-sounds-for-godot/addons/kenney impact sounds/impact_plate_light_002.ogg",
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "path": "assets/audio/prop_metal.wav",
+      "sha256": "d08a911f43517246cf9dba4a36e0479e83eb8019c153fabedd5f3073aa93261c",
+      "bytes": 18038,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "declared-CC0-source-recordings",
+      "evidence": "legal/SOUND-SOURCES.txt and docs/legal/evidence/",
+      "transformation": "tools/audio/import_free_sfx.py",
+      "source_layers": [
+        [
+          "kenney-impact-sounds-for-godot/addons/kenney impact sounds/impact_metal_heavy_003.ogg",
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "path": "assets/audio/prop_wood.wav",
+      "sha256": "6264bfa2033d8cd7cb8dce14773cc5c8b187d33a89a07611c8034d9f7d3c3037",
+      "bytes": 52964,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "declared-CC0-source-recordings",
+      "evidence": "legal/SOUND-SOURCES.txt and docs/legal/evidence/",
+      "transformation": "tools/audio/import_free_sfx.py",
+      "source_layers": [
+        [
+          "kenney-impact-sounds-for-godot/addons/kenney impact sounds/impact_wood_heavy_001.ogg",
+          1.0,
+          1.0
+        ],
+        [
+          "kenney-impact-sounds-for-godot/addons/kenney impact sounds/impact_plank_medium_002.ogg",
+          0.6,
+          1.0
+        ]
+      ]
+    },
+    {
+      "path": "assets/audio/slash.wav",
+      "sha256": "b99c24d9610a2bd78ceeaa1c975b41274a859e60593e046d39dd73ba9cbdf2da",
+      "bytes": 29780,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "declared-CC0-source-recordings",
+      "evidence": "legal/SOUND-SOURCES.txt and docs/legal/evidence/",
+      "transformation": "tools/audio/import_free_sfx.py",
+      "source_layers": [
+        [
+          "Free-SFX/Superpowers/western-fps-2d/woosh-3.opus",
+          1.0,
+          1.15
+        ],
+        [
+          "Free-SFX/Superpowers/top-down-shooter/sword-2.opus",
+          0.55,
+          1.0
+        ]
+      ]
+    },
+    {
+      "path": "assets/branding/game-logos.png",
+      "sha256": "65d219bf2067478099c4565d0ae74567c110ae075dcda8945d83d7d2fce9dc07",
+      "bytes": 557684,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance",
+      "open_issue": "Third-party OpenAI/Claude marks: brand-use review outstanding; user supplied exact image."
+    },
+    {
+      "path": "assets/branding/icon/android-background.png",
+      "sha256": "621f00af8aea2dadb5cd1e8e8ff1f5cfee0988ad7a51e8f2778398d553ff81f0",
+      "bytes": 1725,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/branding/icon/android-foreground.png",
+      "sha256": "84e7d463149f106c33a9a5e2f1f12f7e5ac6443b0402f1dd9adb7745c83a762a",
+      "bytes": 102913,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/branding/icon/android-main.png",
+      "sha256": "e1188ea38f8005bae8f43c67df4f5b41c9f72d065ea622207431518c8ec7b129",
+      "bytes": 65063,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/branding/icon/android-monochrome.png",
+      "sha256": "953840045e0012d20d0bcc6f7ad702714556ceeca55cd27bbe50b8744e57fbb9",
+      "bytes": 27828,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/branding/icon/game-icon.ico",
+      "sha256": "f0cbb3b40a59b05bee3d27843d56a769f580b799c610f2bc27629e3ab8cde0c6",
+      "bytes": 225503,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/fonts/ShadepiPixel.ttf",
+      "sha256": "6942d658f3b58dfb3be0162381396b8493334e2f31aed258401147f19c721c8f",
+      "bytes": 59588,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "SIL-OFL-1.1",
+      "evidence": "font binary metadata and original OFL files"
+    },
+    {
+      "path": "assets/fonts/Silkscreen-Regular.ttf",
+      "sha256": "136ad52a797861b77dfcb68edd90537fbb340b9aaff293483e09cb9d6ddca4bd",
+      "bytes": 30616,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "SIL-OFL-1.1",
+      "evidence": "font binary metadata and original OFL files"
+    },
+    {
+      "path": "assets/fx/blood/atlas.png",
+      "sha256": "4088fa41b87d80aa23e3eae60993d85513659ddf25f21d9cb0a96424f968f5d8",
+      "bytes": 446802,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/fx/bullet.png",
+      "sha256": "89f23040d6f933245ab698eea7a5e3550c96cd8f02cf83bc19a600ebf381227b",
+      "bytes": 409,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/fx/drive/chunks.png",
+      "sha256": "b09532106aea6f7d0db744179b50ff25cf92f82f0b06a0e1dfce407592dad853",
+      "bytes": 1224,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/fx/drive/explosion.png",
+      "sha256": "f09f03b030543ddeeae2df8ca2bf4e0a9166fc11c66764d8307c21ec603ace4f",
+      "bytes": 18831,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/fx/drive/flame.png",
+      "sha256": "21a48d19a8463985d4c19435739cfa5b9a0f469f51c8db20774814fa9eff6d50",
+      "bytes": 2416,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/fx/drive/smoke.png",
+      "sha256": "e7efb6f00a3711c4ef7fe5db178d20d42fd392b9a83da76d49135f7c76f0a7ee",
+      "bytes": 3334,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/fx/lightning.png",
+      "sha256": "ce808a10c48cadbb4a700a8de76bdf11255b984127af6a38987021b3c7ac7a2a",
+      "bytes": 4392,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/fx/muzzle.png",
+      "sha256": "b8237b56c55c99c861f6db22721f74c4c964a39e6552ff250c8c1dccad887f89",
+      "bytes": 2159,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/icon.png",
+      "sha256": "ed6ee8985f1ba6678c9513120f06a4e40f5b8c405511b0dbe708897cabaae707",
+      "bytes": 1587383,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/memories/attack/bots.png",
+      "sha256": "dab6cbf316011718b2f0f55774f321823ea76172381bbdf1a3272d40b9b20d66",
+      "bytes": 1906180,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/memories/attack/combat.png",
+      "sha256": "6dfe6d4118711122884440abbf8ec01a047f676054ed9f5ba2b8e8a4c3aa45fd",
+      "bytes": 1869684,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/memories/attack/courtyard.png",
+      "sha256": "1cd50f8ff19aa7fca29b6952cf3269a55195c40f6b2247996e01c7f6f4f5daed",
+      "bytes": 3681399,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/memories/attack/props-fx.png",
+      "sha256": "532fc6e52679fd145d585081edcccc978d5925e9c48eb6d037455135781da9cf",
+      "bytes": 2078730,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/memories/attack/residents-walk.png",
+      "sha256": "d15d6afbc41871a85c1533d79fd6d9be706009fa0611329656d623d6d6147281",
+      "bytes": 2156446,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/memories/attack/residents.png",
+      "sha256": "cbb4f1be8e34558c618655a15a5e5abe6c7d3eb9905317edba708f2a228ab2e5",
+      "bytes": 2827853,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/memories/attack/warriors-ready.png",
+      "sha256": "136962722286ae43c74c4d00802182b63902b63e33fa851d014d1f1e398b6bba",
+      "bytes": 2094365,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/memories/attack/warriors-run.png",
+      "sha256": "9e7446388dfe77a5656a0fc1b66d8e482b06acb3ef84324c6b962e9f4dfd8d6d",
+      "bytes": 2313586,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/memories/legacy/characters.png",
+      "sha256": "39a02739d427cc9d97ad6fd4fbd104cb0445ccbf854630ac772e28feb46894e2",
+      "bytes": 1263793,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/memories/legacy/courtyard.png",
+      "sha256": "a96a7b6e4d387f18838f5ca08ea17794f841cce66ceaffbcb63da9a5a66deb82",
+      "bytes": 3253314,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/memories/legacy/master-death.png",
+      "sha256": "b1314af175921ad9e2181fd102a45d67e02d2d8edf15ad237b8473898d7da011",
+      "bytes": 1466741,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/memories/legacy/shadepi-aura.png",
+      "sha256": "0d5344967893cb7bf912e3112648a799290bb32ab489fdeeecedb85092a0d114",
+      "bytes": 2624369,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/memories/legacy/temple-closed.png",
+      "sha256": "835b3015e5ee3b2565422682bfd50ca43c7a15f02e9ce99b0e3953751f62e030",
+      "bytes": 2851317,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/memories/legacy/temple-door.png",
+      "sha256": "72e1eb359504b4cb76eb85505608692cdf7c7ab64a5cba111de58af9b0c78e22",
+      "bytes": 2458719,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/memories/legacy/temple-interior.png",
+      "sha256": "a3649ba61ab48590aea9eeb73869e240dedbc03c2ee02c016cab15ec66a9541e",
+      "bytes": 3450314,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/memories/legacy/transfer.png",
+      "sha256": "15cc6344b352586217b2ee01fe06105557bb9dfbd73548e26fa4ba468c37bac9",
+      "bytes": 1269717,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/memories/sacrifice/courtyard.png",
+      "sha256": "8f886b66d6d0507543798e9c23caf5753faba78e947b00eddf9a4a4dd0c8f194",
+      "bytes": 3554221,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/memories/sacrifice/ly-charge.png",
+      "sha256": "822138355708d05a87e4af13a3d177fddeab3bd83cf641201dfd68a4bba894dd",
+      "bytes": 1352582,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/memories/sacrifice/minotaur.png",
+      "sha256": "fef1cfa8f5bdbd561bebb8eaa61336a004f51a82531783237bce1503ad59aacf",
+      "bytes": 2409895,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/menu/start-city.png",
+      "sha256": "ec5b71d014fa48664b1a13c52250a98cd9ddc7cde3e404f3109e2c9c155105b9",
+      "bytes": 1298797,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/menu/start-heroes-hq.png",
+      "sha256": "b3304ea95e8aa320a7a89d7a3807516b21c03eda15b990a47442b6c4b9f012e6",
+      "bytes": 1810282,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/menu/start-heroes.png",
+      "sha256": "074ab763c8d09b657611c18cdfc5b98aca9b6a016e9e521d96538cf3c0353e1b",
+      "bytes": 1364402,
+      "export_filter": "excluded-reference",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/music/Boss.mp3",
+      "sha256": "3a5b7e3f0fdbb954ae930b945d4e27bfc74370db1580ef0a0ea463839a6eb14b",
+      "bytes": 1467898,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declaration-Suno-Pro",
+      "evidence": "2026-12-07 user confirmation; current terms/account receipts not independently verified"
+    },
+    {
+      "path": "assets/music/Fight.mp3",
+      "sha256": "9a9bf15babe755aeceb2a747111d58547c48b3e1dffeba7fd10c5cb3121e2d03",
+      "bytes": 4128277,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declaration-Suno-Pro",
+      "evidence": "2026-12-07 user confirmation; current terms/account receipts not independently verified"
+    },
+    {
+      "path": "assets/music/Level.mp3",
+      "sha256": "a3aff74f70f0d392872ecb44422342ea2f6de08918b4a98911ee3cdd018c6154",
+      "bytes": 4015297,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declaration-Suno-Pro",
+      "evidence": "2026-12-07 user confirmation; current terms/account receipts not independently verified"
+    },
+    {
+      "path": "assets/music/Level2.mp3",
+      "sha256": "2d6b7b5ebed9a49537bbdbc734c266eca4ad0c027cc1573ffb3549815822153d",
+      "bytes": 4445737,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declaration-Suno-Pro",
+      "evidence": "2026-12-07 user confirmation; current terms/account receipts not independently verified"
+    },
+    {
+      "path": "assets/music/Level3.mp3",
+      "sha256": "308b78d191da15594a2adccf02cd0ae9ca6da40af019ad111bc052f2a916fde9",
+      "bytes": 4889641,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declaration-Suno-Pro",
+      "evidence": "2026-12-07 user confirmation; current terms/account receipts not independently verified"
+    },
+    {
+      "path": "assets/music/menu.mp3",
+      "sha256": "6bd5655f3f64ad8ecafb6a3e74797f5dcbc6075eafd1156c2f5ccd8b4214fd6e",
+      "bytes": 4593110,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declaration-Suno-Pro",
+      "evidence": "2026-12-07 user confirmation; current terms/account receipts not independently verified"
+    },
+    {
+      "path": "assets/sprites/companions/drone-hq.png",
+      "sha256": "4546fbd7dfa9b5b243dbc695186ab6392dc922c0e849249bd0640c4c7cdbb76f",
+      "bytes": 178093,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/sprites/companions/drone.png",
+      "sha256": "f77164c91a237e2ee5cd1f7a22ed48a7926e9475f4623b22d4bcda351efd6c79",
+      "bytes": 910,
+      "export_filter": "excluded-reference",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/sprites/companions/nanites-hq.png",
+      "sha256": "9da812a815c851d1f20ada49b66d4222d85ac5bbb032aecff306115e34caed77",
+      "bytes": 53017,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/sprites/companions/nanites.png",
+      "sha256": "fe0faf2cf617375a6dc6acaa095d15ee0250e4645166b5a9c83168a838c60606",
+      "bytes": 310,
+      "export_filter": "excluded-reference",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/sprites/heroes/backup-v0441/raven.png",
+      "sha256": "a73e016367934e2f3a0bb3e34dbbc63e66422039ba65f074ae46a4c71335d6f0",
+      "bytes": 716832,
+      "export_filter": "excluded-reference",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/sprites/heroes/backup-v0441/shadepi.png",
+      "sha256": "e2e8a7010c7a313e75c63cf68a83377f58712164e9b15855f3d61ec30d0d6056",
+      "bytes": 934704,
+      "export_filter": "excluded-reference",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/sprites/heroes/combat-poses.png",
+      "sha256": "0d1f52600caa43c097cd7ab3c0f781b19d3b7c2cd9ffc5d91a26989c2d64d71d",
+      "bytes": 1350503,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/sprites/heroes/raven-hand-cast.png",
+      "sha256": "7b738031530a981e6d5ffac90431d54f3cd7247aad10ff09cb800653bd31ced1",
+      "bytes": 1537798,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/sprites/heroes/raven.png",
+      "sha256": "a73e016367934e2f3a0bb3e34dbbc63e66422039ba65f074ae46a4c71335d6f0",
+      "bytes": 716832,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/sprites/heroes/shadepi.png",
+      "sha256": "e2e8a7010c7a313e75c63cf68a83377f58712164e9b15855f3d61ec30d0d6056",
+      "bytes": 934704,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/sprites/npcs/contact-poses.png",
+      "sha256": "915cf5ff5fcb26e256e0a97876bbf7049936c161b27e8e4a194716962716007d",
+      "bytes": 1941422,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/sprites/npcs/dive-virus.png",
+      "sha256": "5935c46b6da28a2fed14c8fb9c2045c640874a873ff5dceeb4d31579deade8de",
+      "bytes": 1097437,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/sprites/npcs/ice-guardian-combat.png",
+      "sha256": "2ff48c9b0cab87ba7699cc5db2b8a1d53ec4016c866e4331520a7ab8ee3a2145",
+      "bytes": 2064587,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/sprites/npcs/ice-guardian.png",
+      "sha256": "cdc9d6bf10b9a2ac5298cfca152b12134574aaaed17a88d5c334a2046f4d7666",
+      "bytes": 2019145,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/sprites/npcs/jackal.png",
+      "sha256": "76357faee1b2678be157b9ff1ede4e4216b625dd8ba688100fe38f340802d502",
+      "bytes": 1092013,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/sprites/npcs/kenzo.png",
+      "sha256": "1f916c5e2c6b6d39f28b17b32a8809bee45c77c81624fde36d5b2c47875ee6f7",
+      "bytes": 951656,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/sprites/npcs/punk-1.png",
+      "sha256": "d26f1eec0706a18844069d53190f7e5b96a400995f3b94854c2640a7833112cf",
+      "bytes": 936781,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/sprites/npcs/punk-2.png",
+      "sha256": "3c92d32d6418a1f22e75228fa30898879781c81d161f1ee8fceb402d357ca9d0",
+      "bytes": 889260,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/sprites/npcs/punk-3.png",
+      "sha256": "394dca51b39bb1bfd762e26020b7ccf44c8a4b99445b5d9581e623b04ec5a799",
+      "bytes": 1029568,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/sprites/npcs/punk-4.png",
+      "sha256": "40e5fd563f04acfd62dce7fb2128d96710dee429b0fbdc3c19ed432ce067d598",
+      "bytes": 991871,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/sprites/npcs/shooter-violet.png",
+      "sha256": "6ca41fce8936e417ecfee8424f5d3a78f179981b42100ea638b29f260672af55",
+      "bytes": 729456,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/sprites/npcs/shooter-visor.png",
+      "sha256": "5613d31c08d606cc235d3b6ba1746ebab9afce18a918cac25068e6525256f4de",
+      "bytes": 694906,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/story/chapter-one/poses.png",
+      "sha256": "bbb9be58764e7211a08ad80922e9421c21c6b29b0491e99c83d2cb05eba37dde",
+      "bytes": 972406,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/story/departure/cockpit.png",
+      "sha256": "e26b66021fb69a1a9021168d9fb313586e0a86472ab0607d66db56f5e5a3ac79",
+      "bytes": 3346085,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/story/departure/hangar-empty.png",
+      "sha256": "95e4df96b808917262107f33a46c350013da0e4716476dc297771a91e1ae5cc9",
+      "bytes": 2538725,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance",
+      "open_issue": "Original flag persists in source image beneath opaque runtime KOBAN-TEC overlay."
+    },
+    {
+      "path": "assets/story/hangar-discovery/platform.png",
+      "sha256": "689b35447bdf50d6f71e8df90aab97e775f329702080a307d252792a2ccc9553",
+      "bytes": 2467850,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/story/hangar-discovery/shaft.png",
+      "sha256": "0a3b1bcd8fee4c0d9dd566a9bd1a2baacd3872659d3c63f6a2950d06d7907f2d",
+      "bytes": 2703289,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/story/hangar-discovery/switch.png",
+      "sha256": "062ea1a8a2138130b849e03bcec8d96fb60264309b01724123b4abeccda83eac",
+      "bytes": 1381941,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/story/ice-bath/poses.png",
+      "sha256": "0c70429fbd162b64bd9b6d4971f1322486678bb21f5b3004a0343104009fa8d5",
+      "bytes": 2231194,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/story/lake/dragon-flight.png",
+      "sha256": "aeb5735aabbe06fdf6d8b13234b0bf079e113c9f2d2f790b579afe1accc7b087",
+      "bytes": 1403967,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/story/lake/dragon.png",
+      "sha256": "fac8c664300d79f65cee97043536edc8edf648b1d89f455b45d6597a2494dcce",
+      "bytes": 1685764,
+      "export_filter": "excluded-reference",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/story/lake/epilogue/alien-swarm.png",
+      "sha256": "7872c9754d37571658e31ddbdd471df3d4d7a116bcf76bfa77ba9d79db1715c8",
+      "bytes": 3174854,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/story/lake/epilogue/clearing.png",
+      "sha256": "fb463af96c402db4a1bd6bf255d927cc078671fdb445706ff4fd5ba533a9f34f",
+      "bytes": 3758657,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/story/lake/epilogue/rose-petals.png",
+      "sha256": "b5e02aba2679d300184a752883ca204a4f00a429bca3860c5142b2e2b4998812",
+      "bytes": 753474,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/story/lake/poses-moon.png",
+      "sha256": "ee6c98a25690f31ee065b007d3590ee6f787505c27a864d8922cc61f2d47c3ba",
+      "bytes": 1488050,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/story/lake/poses.png",
+      "sha256": "937771c8c9678f2769cdb0643f2d3fb468374d66181eac04e987cf743ea15fb4",
+      "bytes": 1795252,
+      "export_filter": "excluded-reference",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/story/outbound/cockpit-night.png",
+      "sha256": "eb45379c64186febbc04ae6201dedd5977b78de00197ef24cd27fbf048932d00",
+      "bytes": 3346983,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/story/outbound/desert.png",
+      "sha256": "a50efc6fba6249f4b42b78c4da6a82c0ca7810415719c9ad440d63a8aab9dd7d",
+      "bytes": 2425289,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/story/reactions/poses.png",
+      "sha256": "bdc7df22ba7e56d34f8dbb21e1aa373c4297acd4ab8cfed23b3223021055c9a3",
+      "bytes": 1079287,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/story/sanctuary/poses-game.png",
+      "sha256": "ffadbf8e9309921f026ad1ab1d98a4cf52f97a4b67ce73f60fb8fb183227ad92",
+      "bytes": 1800689,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/story/sanctuary/poses-seated.png",
+      "sha256": "5164dcb69fbeb2dfb73560e0b5bde8c165bbaad8093fbbbfed6b106b977895c1",
+      "bytes": 2853992,
+      "export_filter": "excluded-reference",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/story/sanctuary/poses.png",
+      "sha256": "201210b3a41b963a8291f4e66cf2e69b93a1ea53ed5f6c8c3f55faaed22a4c42",
+      "bytes": 1955362,
+      "export_filter": "excluded-reference",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/story/tower/alarm-lights.png",
+      "sha256": "69c6ce1cc6325ddec411624add5c6bc91fb85cf23ae1e0646871e4a434e8ce0e",
+      "bytes": 459,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/story/tower/exterior.png",
+      "sha256": "6a4bb34047d183627f1e9f2a4e319b396ec2abafb722a06b96684efe43572b2a",
+      "bytes": 2957270,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/story/tower/kenzo-poses.png",
+      "sha256": "18b38f8937b04cbccc4798bc1b4fa66e080fea64436af581ee637e6409e70ef7",
+      "bytes": 1666305,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/story/tower/koban-banner.png",
+      "sha256": "332a90cb64050454041fa21838f3a733110746498a7bcbf066856a489e0a66b7",
+      "bytes": 1913142,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/story/tower-plan.png",
+      "sha256": "e891b7efd428be29a7cac6e977c01dc9afb877e87725df1d5a0d1d7d22221aea",
+      "bytes": 2228,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/artos/button.png",
+      "sha256": "353227060509c77b146d83d388db63cb98bcaaaff762077936f05d1b439ead0b",
+      "bytes": 633,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/artos/cells.png",
+      "sha256": "76414746ce94ae1d7c8da63c434389e781434c7949a877dcefdf3cefe2a863fc",
+      "bytes": 290,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/artos/frame.png",
+      "sha256": "b8546ea682c7af017e340de803ad4d8d191bfa7dfd68c8115e3a8181e0fcd7d9",
+      "bytes": 968,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/artos/header.png",
+      "sha256": "bedf53b7b9c30a4508abcf830aa0f122fc85871a58c947ae3c961072ab17cdf1",
+      "bytes": 340,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/artos/parts.png",
+      "sha256": "4a144e3539e67c759b52995bc1e20f5c2ad500c603f2e502cb727a7ed0e304ca",
+      "bytes": 353,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/emblems.png",
+      "sha256": "6f922dddd5638855dc85125755bd64531f70a9d60048e82d7ee32d9e5be166ab",
+      "bytes": 1925,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/jackal/button.png",
+      "sha256": "40231f87eb93245b99a3d090ebb35089bff111dfa72b62abb1af1760bd0a280c",
+      "bytes": 629,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/jackal/cells.png",
+      "sha256": "f8bf69cc9f9f2a8ce741022d1201aa6fbc7abe4107e14d0eb01d5b047cc7c1b2",
+      "bytes": 290,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/jackal/frame.png",
+      "sha256": "367d63a74860e9d88c8b984a13deb23134f5648b3e3a904b5466e6537b1bdf7c",
+      "bytes": 1003,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/jackal/header.png",
+      "sha256": "c889dce06734a93840101e11ce4291a62353a0da80d8e65e4a84f26b01d1f75a",
+      "bytes": 342,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/jackal/parts.png",
+      "sha256": "09e7cbe3ac4574484d9724f76fb36f95a6f2ab6cea927b8e70abf5ad622a7848",
+      "bytes": 348,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/lake/button.png",
+      "sha256": "a8d1ddb4558ca8c2c8526cf491b278800b568a6bd79e3bf07abe4ef16f982e7a",
+      "bytes": 642,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/lake/cells.png",
+      "sha256": "5673ef6abdf40376f583d2bb3602aa80e00b5a43d699722352283a6d04083476",
+      "bytes": 291,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/lake/frame.png",
+      "sha256": "8fc9a6ab89ae1333189bc5e004e6ee60801279a42778e32df73af731098300f7",
+      "bytes": 953,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/lake/header.png",
+      "sha256": "00fd8a666fc47b509fee0a781b500cb0bf7e77643263fa8e0822ce96b9b80047",
+      "bytes": 333,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/lake/parts.png",
+      "sha256": "f41250db21d2df6b717f84d4a9e20a92a6f1d38b736aaabf6a7d432ede5c0f2a",
+      "bytes": 358,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/marker.png",
+      "sha256": "c996337205bb6a43d9fbd833446409c7a0d6eacfca83f24a0e4a3dc56b0690e2",
+      "bytes": 1162,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/order/button.png",
+      "sha256": "e6994da31bd83e583365c5ad7a780fb7e0a5ab37873b037a2686145067aaf03c",
+      "bytes": 643,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/order/cells.png",
+      "sha256": "513b009f35316a6e475f708d1507e753a8d40e00d06d1a610289f04a41fcc521",
+      "bytes": 293,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/order/frame.png",
+      "sha256": "73497823e0b2e365f1f4c19db8c93825ced79a91a269dea8e23786e986b9a022",
+      "bytes": 977,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/order/header.png",
+      "sha256": "4b55ec1abcb1dae0d00a0a3b3b992258c26052279f2a823877106adbf07c7ce9",
+      "bytes": 338,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/order/parts.png",
+      "sha256": "e21544afc996bb97eceb00fa1f35954782a572a124c3c9fb6e7bc2657aa3a183",
+      "bytes": 361,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/raven/button.png",
+      "sha256": "0d46b2c64bc691e2c733c07a3dabc574dc390d469054ba510ddde05faaf09a50",
+      "bytes": 628,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/raven/cells.png",
+      "sha256": "c39f8f01bfc7f8c062640990065317dc159d779de54854612d9dcca5854f3c51",
+      "bytes": 293,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/raven/frame.png",
+      "sha256": "6b696c9068964d4b119b66a04568cc89411db9694f0d5ba1153c30deb0a35391",
+      "bytes": 976,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/raven/header.png",
+      "sha256": "fbb0b6685ffb3d19a9e38736deee05d6e4e902234566ef8ae8dadc40b8f97fb6",
+      "bytes": 339,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/raven/parts.png",
+      "sha256": "4d8ec028be951d982d8d797707bf022a2ac58734d4fbd7e172c289f80e5266df",
+      "bytes": 351,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/touch/charge.png",
+      "sha256": "ed2086664886dc3327758cbd214c78fb9eedf0dabd3b4d07cfb4fbbe081ebbdf",
+      "bytes": 96047,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/touch/dodge.png",
+      "sha256": "42decb079a7ea0ed57f8fee5ffbc2b572b8cfd57bdbfba2c60909eff26ba7643",
+      "bytes": 77272,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/touch/hack.png",
+      "sha256": "849907fcd31858bd6663d6d148daec4b3cf6e5abe4024a30673a0d68aec2b832",
+      "bytes": 110104,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/touch/interact.png",
+      "sha256": "c52f89d13fde9efc9e9b8b62f6f690b5b0ed572246e6649fd807fc0268ba84f8",
+      "bytes": 104737,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/touch/katana.png",
+      "sha256": "4c228fb9c8a5409a367dae0e887bdc3ea132fff9c259ed43a52e6f6de07724c1",
+      "bytes": 68845,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/touch/kick.png",
+      "sha256": "8397369900e42d437c59f410e1791bda6cf373b0d817f6a598ab2c61d049e139",
+      "bytes": 89030,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/touch/pistol.png",
+      "sha256": "77141208f6f79655d99ba73f54baadda10b5605dfee6b3c872d16624ecfcb75e",
+      "bytes": 66542,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/touch/ring.png",
+      "sha256": "cb449aa9971159366fde39381883c9d2612a2087e6010bd9e522d5b2d57dcec8",
+      "bytes": 93728,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/touch/thumb.png",
+      "sha256": "f22bc127416a9d9727ea433fc4da83546fe6ae0bbce46161775904767dbcba56",
+      "bytes": 86202,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/tower/button.png",
+      "sha256": "1e9444ded3ecb3073a05eb672c87d2c486db1d21f2dd4ae1ec510e419e264b5f",
+      "bytes": 630,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/tower/cells.png",
+      "sha256": "c954b95a32946bc34e2fe1858fdd73068edc49b00c9a0d3f0f437371350373f5",
+      "bytes": 290,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/tower/frame.png",
+      "sha256": "27b7b824cc8f3126fa1e5571cf547294f07847dd8641d41e29927fffb7f53459",
+      "bytes": 984,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/tower/header.png",
+      "sha256": "e64635db8bcccb0b69a15f4d08be519de9928e5848c1430ab7b92e4af33266a4",
+      "bytes": 327,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/ui/tower/parts.png",
+      "sha256": "92bc816e4e6eb33c868c03032a0e7e80bc1b97cde1cd1d5b8ca3d95531cd2295",
+      "bytes": 345,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/vehicles/aerodyne/airframe.png",
+      "sha256": "0535dd197f996746762fd0e12f1a58e97df3b5617391b2778ba290f56d5f1d9e",
+      "bytes": 2269721,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/vehicles/aerodyne/banks.png",
+      "sha256": "841fd943aad998d1e71301ecedf1fb21a560c9e31f26f062d814641d823e667a",
+      "bytes": 2283411,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/vehicles/aerodyne/side-flight.png",
+      "sha256": "2ae0fb7d130f41c88898eb5cb6ec14afee352673af61c3f0702988dce5318002",
+      "bytes": 1888999,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/vehicles/motorcycle/riding.png",
+      "sha256": "51e53d06e5da8dd1f6c4a831908ae905fcbdea0b97129629398a5070817697fd",
+      "bytes": 1356008,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/vehicles/pursuit/car.png",
+      "sha256": "0213c455ce982b33fc30d6e0217d294cfc1d023dcd3b42f5031e2649bd79f396",
+      "bytes": 1360480,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/vehicles/pursuit/drone.png",
+      "sha256": "a37c5a306d91748e27400e2e76265300b139eb667a55798ebb8173c590642b47",
+      "bytes": 2081391,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/vehicles/pursuit/rollover.png",
+      "sha256": "3b5e2f10b698a2ab7faf7d14e353c8e409d2e9366909552e98a770d292617280",
+      "bytes": 2398441,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/vehicles/pursuit/wreck.png",
+      "sha256": "f808f7b4f4b28d20afa8d399f62ea7eb50743256ed3c0a5e6aa67e07287a6b7a",
+      "bytes": 88141,
+      "export_filter": "excluded-reference",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/world/destructibles.png",
+      "sha256": "025220a2a4266bfff226d1d9d69954929cf1e76a4725177d8ad36d7675f1ed0c",
+      "bytes": 22825,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/world/hq/bike-parked.png",
+      "sha256": "1300152e48edc66478ef8626130b648162f2259553fc4c8dfc259c7c634d927a",
+      "bytes": 118920,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/world/hq/flight-props.png",
+      "sha256": "ca882ee2f236a46ffc210656c0273485ad5496dda25381d6b12cb16a828744ab",
+      "bytes": 2139,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/world/hq/props.png",
+      "sha256": "d00bfc14571d1496422db131096bc14e6ee158d982185c129e6caf8d7dae9113",
+      "bytes": 1860154,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/world/hq/vehicles.png",
+      "sha256": "8f284e5034c79f0a05ff333ca7e12e2fe4100a012604ba1a54dfe707a5cd00b2",
+      "bytes": 1390199,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/world/light.png",
+      "sha256": "13d0de595828046a26e487cfd688c47f854fe0dbfe44977971da7e46bd0d017f",
+      "bytes": 4019,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/world/painted/airspace.png",
+      "sha256": "777be56c949ab2faa7dfcce1cb4bd930d68e72f53c7b34c48ff53a00696ac15c",
+      "bytes": 2383531,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/world/painted/alley.png",
+      "sha256": "b1891f9dd384ae61b02c101e2abcbc2d451eb98983dbaa5fa6ca5c9183af85ec",
+      "bytes": 2958654,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/world/painted/ambush.png",
+      "sha256": "bcbd4e76ea160f77dd44107c791b047b5fd5394bb34bbf8304716e9967512a9c",
+      "bytes": 3200583,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/world/painted/apartment.png",
+      "sha256": "9a13e99838fec475d3fbcdf66e36f5ec7dcd254bd52428cf4c827082f238fffc",
+      "bytes": 2346202,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/world/painted/backalley.webp",
+      "sha256": "0ce3e59749849baad928b138de1c99fc4785698592147ee9cab053215f1c587b",
+      "bytes": 665436,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/world/painted/chamber-connected.png",
+      "sha256": "a2dc29d0a580595d7fdf9d27f49c1156bc6e39a7deb04a6614eb040abd69b654",
+      "bytes": 2140359,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/world/painted/chamber.png",
+      "sha256": "6d0c4e01fa374e3c5240bd009ba21b73762f140bbf1e3379aec57123264de6c7",
+      "bytes": 2436499,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/world/painted/compensator-clear.png",
+      "sha256": "3ab30d4d427db37602f5e9b08da4bfec7ee54f3215a30332c8c4064a6de80128",
+      "bytes": 2216572,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/world/painted/compensator.png",
+      "sha256": "03c4ed794eca0bb2b0dd218f5e5155346e1942bcbec82458dc7b8f4bbc5d4594",
+      "bytes": 2383214,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/world/painted/dive-archive.webp",
+      "sha256": "06a88126bdb4fc8fffb32e51c35409faac47a41aa2c7a8586b16b93c2e4237f8",
+      "bytes": 595608,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/world/painted/dive-core.webp",
+      "sha256": "f411c58b114d03b8513dbc39440333da18de9a03f23c33a4ad601ee754197bdc",
+      "bytes": 580078,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/world/painted/dive.png",
+      "sha256": "e56001cfe717638d5a831e57b9df707b623c1ecf85fb056ca8437b51ffeb3a06",
+      "bytes": 2803206,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/world/painted/garage.png",
+      "sha256": "cb8a3c49a1bb0d8a60ef78a697b75978f09d12883072175c9d5f9317b6e8c043",
+      "bytes": 2769052,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/world/painted/hangar.png",
+      "sha256": "c9a8358d91455f4ac5ff6c2ffc8ccf9244f64d3701566042d981ce9e8966cd4d",
+      "bytes": 2693040,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance",
+      "open_issue": "Original flag persists in source image beneath opaque runtime KOBAN-TEC overlay."
+    },
+    {
+      "path": "assets/world/painted/hideout.png",
+      "sha256": "19c90dafca7403867cb9659687c2757601f481c368b98e49c612c40e5d42508d",
+      "bytes": 2666014,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/world/painted/highway-b.webp",
+      "sha256": "1820b6e01126d36abb8ddb586d638e643b81d87894149cf34e88c31be1e44f0a",
+      "bytes": 610874,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/world/painted/highway-c.webp",
+      "sha256": "2db2ef5f2a0c18970079e64cf1a96de96d4bf595c97494a2b281864b67a04755",
+      "bytes": 563982,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/world/painted/highway.png",
+      "sha256": "768847de7e3933020f8f6c0cfb95d20d9bce2fb95a2f023268b1a77e432102e6",
+      "bytes": 3153008,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/world/painted/industry.png",
+      "sha256": "b70f517e629c8633d36045958a7e8c5f3074b849a8354428dd6dcfd13ec0bf35",
+      "bytes": 3038459,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/world/painted/lakeside.png",
+      "sha256": "4b5e3bc26ea4055f5893e895b50bf1ac4288b8cabdff83ebd582b8546e035d3b",
+      "bytes": 3177005,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/world/painted/market.png",
+      "sha256": "2f8106ef6ab7d67f576a6d7e72b37dfcc5810e9c74f6133044299e7fbf30cabb",
+      "bytes": 3139523,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/world/painted/memory.png",
+      "sha256": "d30598a933013e746b9407f6f2e7eedd204e881477facde897cad8b8e3beeba1",
+      "bytes": 2675756,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/world/painted/overpass.webp",
+      "sha256": "3ed5e52daba70bdcdfed9d8fd0911676a0df3df5c8cdd32f588f51e6b973ba71",
+      "bytes": 208506,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/world/painted/rooftop.png",
+      "sha256": "1b64b1bd9163c72912f4ef7f817ecc6e193a0a97764b96d1fcf53ef5f3a4b0a7",
+      "bytes": 2751788,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/world/painted/skyway.webp",
+      "sha256": "699732a7d1243cc38e09cbfd27b7d17db13623195341cfe55cfe667498dd4f96",
+      "bytes": 492576,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/world/painted/suite.png",
+      "sha256": "e895381bc8179c50ebbb11e13df08bd1ec7c6984010aaef8cea0206091c21cfa",
+      "bytes": 2793104,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/world/painted/tower-corridor.webp",
+      "sha256": "26e9d3f14b4ec88a2aa4599f5855aee374056c0fab811d0668474a3e38d8826a",
+      "bytes": 254470,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/world/painted/tower-lobby.webp",
+      "sha256": "73494760307aaaa0f728a5a3dd844753fb43533c149cfa70e12730365ed97cf3",
+      "bytes": 329880,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/world/painted/tunnel.webp",
+      "sha256": "9bcc678d479fc63d06dc06d9bbdf111d476e7f0cf79e8913008cbf1a2c7cdb07",
+      "bytes": 519962,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/world/props.png",
+      "sha256": "2cca1b5240fc5a01bd7fc9f1a96f57b9cd20643cb46e8efcc76e16b5663c2718",
+      "bytes": 969,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/world/technology/electrical.png",
+      "sha256": "fd144c61cbbe1fc4703ff2bc346700cb5b1805267967f0c9da2140b673f12251",
+      "bytes": 2245857,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    },
+    {
+      "path": "assets/world/technology/server.png",
+      "sha256": "299ffc9fbb0ef0f3fd73648ff5c6b609b55b4212171440f481b6d1000f0c4837",
+      "bytes": 2481415,
+      "export_filter": "eligible-resource-not-proof-of-use",
+      "rights_basis": "owner-declared-art-and-generated-output",
+      "evidence": "2026-12-07 owner declaration; no independent third-party clearance"
+    }
+  ]
+}

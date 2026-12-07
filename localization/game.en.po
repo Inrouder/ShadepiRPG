@@ -379,8 +379,8 @@ msgid "Seine unerschütterliche Entschlossenheit bricht etwas in ihr auf. Die D�
 msgstr "His unwavering resolve breaks something open inside her. The walls around her past begin to crack."
 
 #: scripts/campaign.gd:1332
-msgid "Mein Vater war Programmierer bei Arasaka. Brillant. Kenzō Moriyama hat ihn beneidet – und meine Eltern ermorden lassen."
-msgstr "My father was a programmer at Arasaka. Brilliant. Kenzō Moriyama envied him – and had my parents murdered."
+msgid "Mein Vater war Programmierer beim Konzern. Brillant. Kenzō Moriyama hat ihn beneidet – und meine Eltern ermorden lassen."
+msgstr "My father was a programmer at the corporation. Brilliant. Kenzō Moriyama envied him – and had my parents murdered."
 
 #: scripts/campaign.gd:1333
 msgid "Danach hat er mich jahrelang gefangen gehalten. Ein Spielzeug, das er nach Belieben quälte und brach."
@@ -419,8 +419,8 @@ msgid "Perfekt. Damit komme ich klar. Wie finden wir Kenzō?"
 msgstr "Perfect. I can work with that. How do we find Kenzō?"
 
 #: scripts/campaign.gd:1382
-msgid "Ich weiß, wo er wohnt. Immerhin war ich jahrelang sein Spielzeug. Der Arasaka-Tower – die Elite wohnt natürlich ganz oben."
-msgstr "I know where he lives. I was his toy for years, remember? Arasaka Tower – the elite always live at the top."
+msgid "Ich weiß, wo er wohnt. Immerhin war ich jahrelang sein Spielzeug. Der Konzern-Tower – die Elite wohnt natürlich ganz oben."
+msgstr "I know where he lives. I was his toy for years, remember? The corporate tower – the elite always live at the top."
 
 #: scripts/campaign.gd:1384
 msgid "Towerplan am Terminal prüfen · Aufzug, Dach, Scanner"
@@ -531,8 +531,8 @@ msgid "Geheimes Werkbanksymbol finden"
 msgstr "Find the hidden workbench symbol"
 
 #: scripts/campaign.gd:1661
-msgid "ARASAKA TOWER / LANDEPLATZ"
-msgstr "ARASAKA TOWER / LANDING PAD"
+msgid "KONZERN-TOWER / LANDEPLATZ"
+msgstr "CORPORATE TOWER / LANDING PAD"
 
 #: scripts/campaign.gd:1661
 msgid "Heiße Luft peitscht über die Plattform, das Metall knackt. Der Aerodyne steht."
@@ -1423,8 +1423,8 @@ msgid "MONITORLICHT"
 msgstr "MONITOR GLOW"
 
 #: scripts/chapter_two.gd:738
-msgid "Auf dem Metall spiegelt sich eine eingravierte Seriennummer: Militech Minotaurus XC2534S."
-msgstr "An engraved serial number catches the light on the metal: Militech Minotaurus XC2534S."
+msgid "Auf dem Metall spiegelt sich eine eingravierte Seriennummer: Minotaurus-Kampfmech XC2534S."
+msgstr "An engraved serial number catches the light on the metal: Minotaurus combat mech XC2534S."
 
 #: scripts/chapter_two.gd:739
 msgid "Ich brauche Informationen über den Betreiber dieser Mechs. Seit fünf Jahren suche ich nach Spuren. Jeder, der etwas wusste, hat sich lieber selbst umgebracht, als mit mir zu reden."
@@ -1463,8 +1463,8 @@ msgid "Hast du deine Spuren verwischt? Von wem sprichst du?"
 msgstr "Did you cover your tracks? Who are you talking about?"
 
 #: scripts/chapter_two.gd:771
-msgid "Ich bin keine Anfängerin! Kenzō Moriyama. Ein hohes Tier bei Arasaka – Finanzen, Spionage, ein sadistischer Mistkerl."
-msgstr "I'm not an amateur! Kenzō Moriyama. An Arasaka big shot – finance, espionage, sadistic bastard."
+msgid "Ich bin keine Anfängerin! Kenzō Moriyama. Ein hohes Tier beim Konzern – Finanzen, Spionage, ein sadistischer Mistkerl."
+msgstr "I'm not an amateur! Kenzō Moriyama. A corporate big shot – finance, espionage, sadistic bastard."
 
 #: scripts/chapter_two.gd:772
 msgid "Ich weiß nicht, ob er für dein Massaker verantwortlich ist. Aber die Spuren der Minotauren führen direkt zu einem seiner verdeckten Projekte. Ich stehe selbst auf seiner Liste. Bleib lieber weg von ihm."
@@ -4292,3 +4292,67 @@ msgstr "Attempts: %d"
 
 msgid "1  Wähle für jeden Pin rechts einen Zielsteckplatz. Links / Rechts\n    wechselt die Belegung; der Pinname links ist der Ausgang.\n2  Kreuze TX und RX. GND bleibt GND, VCC bleibt VCC, DATA bleibt DATA.\n3  Wähle zwei Widerstände, deren Summe 120 Ohm ergibt.\n4  Verbindungen prüfen zeigt korrekte Pins als grüne LEDs.\n    Auch die Widerstandssumme muss stimmen. Bei 0 Versuchen\n    sperrt die Platine. Nach erfolgreicher Prüfung Übernehmen wählen."
 msgstr "1  Choose a target socket on the right for each pin. Left / Right\n    changes the assignment; the pin name on the left is the source.\n2  Cross TX and RX. GND stays GND, VCC stays VCC, DATA stays DATA.\n3  Choose two resistors whose values add up to 120 ohms.\n4  Check connections lights correct pins with green LEDs.\n    The resistor total must also match. At 0 attempts, the board locks.\n     After a successful check, select Apply."
+
+#: v0.72.0 CodexAI credits
+msgid "CREDITS / LIZENZEN"
+msgstr "CREDITS / LICENSES"
+
+#: v0.72.0 CodexAI credits
+msgid "↑ ↓ · Scrollen     LB / RB · Bereich"
+msgstr "↑ ↓ · Scroll     LB / RB · Section"
+
+#: v0.72.0 CodexAI credits
+msgid "Zurück · B"
+msgstr "Back · B"
+
+#: v0.72.0 CodexAI credits
+msgid "Credits / Lizenzen"
+msgstr "Credits / Licenses"
+
+#: v0.72.0 CodexAI credits
+msgid "ENGINE"
+msgstr "ENGINE"
+
+#: v0.72.0 CodexAI credits
+msgid "Godot Engine · MIT"
+msgstr "Godot Engine · MIT"
+
+#: v0.72.0 CodexAI credits
+msgid "Godot contributors · Juan Linietsky · Ariel Manzur"
+msgstr "Godot contributors · Juan Linietsky · Ariel Manzur"
+
+#: v0.72.0 CodexAI credits
+msgid "SCHRIFTEN · SIL OFL 1.1"
+msgstr "FONTS · SIL OFL 1.1"
+
+#: v0.72.0 CodexAI credits
+msgid "ShadepiPixel / Jersey 10 · Silkscreen"
+msgstr "ShadepiPixel / Jersey 10 · Silkscreen"
+
+#: v0.72.0 CodexAI credits
+msgid "The Soft Type Project Authors · The Silkscreen Project Authors"
+msgstr "The Soft Type Project Authors · The Silkscreen Project Authors"
+
+#: v0.72.0 CodexAI credits
+msgid "TONQUELLEN · CC0 1.0"
+msgstr "SOUND SOURCES · CC0 1.0"
+
+#: v0.72.0 CodexAI credits
+msgid "Kenney · Pixel-boy / Sparklin Labs · qubodup"
+msgstr "Kenney · Pixel-boy / Sparklin Labs · qubodup"
+
+#: v0.72.0 CodexAI credits
+msgid "Vollständige Hinweise: Optionen → Credits / Lizenzen"
+msgstr "Full notices: Options → Credits / Licenses"
+
+#: v0.72.0 CodexAI credits
+msgid "Projekt & Nutzung"
+msgstr "Project & Use"
+
+#: v0.72.0 CodexAI credits
+msgid "Schriften & Ton"
+msgstr "Fonts & Sound"
+
+#: v0.72.0 CodexAI credits
+msgid "Engine & Bibliotheken"
+msgstr "Engine & Libraries"

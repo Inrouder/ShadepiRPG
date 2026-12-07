@@ -1,0 +1,24 @@
+SHADEPI · ECHOS IN NEON — music, artwork and creation credits
+v0.72.0 · CodexAI · 2026-12-07
+
+Idea, story, character design, lyrics, illustration and development: Shadepi.
+Image generation tools: ChatGPT / Gemini / Claude / Shadepi.
+Game implementation: Codex AI / Claude / Shadepi.
+Music: Shadepi / Suno.
+
+The project owner confirmed on 2026-12-07 that the story and images are their
+own and that the six supplied music tracks are their own Suno Pro outputs
+with the relevant usage rights. This records the owner's declaration; it is
+not an independent account, authorship or third-party rights certification.
+
+Tracks (assets/music/): Boss.mp3, Fight.mp3, Level.mp3, Level2.mp3,
+Level3.mp3, menu.mp3. These tracks are not licensed as CC0 or under Godot's MIT
+license. See PROJECT-USE-NOTICE.txt for the game's permitted use.
+
+The separate synthesis tools generate the project's remaining electronic,
+calibration, vehicle and ambience sounds. Imported third-party recordings
+are identified separately in SOUND-SOURCES.txt.
+
+Tool names and logos identify tools used in development. Their respective
+owners retain their rights. No sponsorship, endorsement or partnership is
+claimed. An attribution does not replace permission to use a trademark.

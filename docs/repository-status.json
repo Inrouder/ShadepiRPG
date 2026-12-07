@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "0.71.0",
+  "version": "0.72.0",
   "author": "CodexAI",
   "entries": [
     {
@@ -209,6 +209,23 @@
         "assets/branding/icon"
       ],
       "note": "v0.69.2 CodexAI: game icon derived from user dragon symbol; PNG/ICO and safe Android launcher layers."
+    },
+    {
+      "status": "active",
+      "paths": [
+        "legal",
+        "scripts/legal_notices.gd",
+        "scripts/credits_panel.gd"
+      ],
+      "note": "v0.72.0 CodexAI: vollständige Offline-Hinweise und Credits in Optionen; keine pauschale Lizenz über das ganze Spiel."
+    },
+    {
+      "status": "record",
+      "paths": [
+        "docs/legal",
+        "docs/itchio"
+      ],
+      "note": "v0.72.0 CodexAI: Rechteinventar mit offenen Markenpunkten und nicht veröffentlichtes itch.io-Seitenpaket; Dokumentation, keine Laufzeitmedien."
     }
   ]
 }

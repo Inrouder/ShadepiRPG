@@ -53,6 +53,8 @@ jobs:
           unzip -q -j /tmp/templates.tpz 'templates/windows_release_x86_64.exe' 'templates/linux_release.x86_64' 'templates/android_debug.apk' -d "$target"
       - name: Audit repository status, links and export boundaries
         run: python3 tools/audit_repository.py
+      - name: Validate rights inventory, offline notices and credits
+        run: python3 tools/legal/audit.py
       - name: Validate auxiliary asset generator
         run: node --check tools/generate_assets.cjs
       - name: Import resources
@@ -134,6 +136,12 @@ jobs:
           set -euo pipefail
           XDG_DATA_HOME=/tmp/shadepi-difficulty-ci godot --headless --script res://tests/difficulty.gd 2>&1 | tee /tmp/difficulty.log
           if grep -Eq 'SCRIPT ERROR|^ERROR:|FAIL:' /tmp/difficulty.log; then exit 1; fi
+      - name: Validate legal text, controller navigation and credits return focus
+        shell: bash
+        run: |
+          set -euo pipefail
+          XDG_DATA_HOME="$(mktemp -d /tmp/shadepi-legal-ci.XXXXXX)" godot --headless --script res://tests/legal_credits.gd 2>&1 | tee /tmp/legal-credits.log
+          if grep -Eq 'SCRIPT ERROR|^ERROR:|FAIL:' /tmp/legal-credits.log; then exit 1; fi
       - name: Validate visible HQ popup pixels on a virtual desktop
         shell: bash
         run: |
@@ -415,6 +423,8 @@ jobs:
           build/linux/Shadepi-Echos-in-Neon.x86_64 --headless --quit-after 90
           cp README.md docs/GODOT-LICENSE.txt docs/GODOT-COPYRIGHT.txt build/windows/
           cp README.md docs/GODOT-LICENSE.txt docs/GODOT-COPYRIGHT.txt build/linux/
+          python3 tools/legal/package.py build/windows
+          python3 tools/legal/package.py build/linux
       - name: Prepare project source
         shell: bash
         run: |
@@ -504,9 +514,9 @@ jobs:
           GH_REPO: ${{ github.repository }}
         run: |
           set -euo pipefail
-          cd windows && zip -9 ../ShadepiRPG-Windows.zip * && cd ..
+          cd windows && zip -9 -r ../ShadepiRPG-Windows.zip * && cd ..
           chmod +x linux/Shadepi-Echos-in-Neon.x86_64
-          cd linux && zip -9 ../ShadepiRPG-Linux.zip * && cd ..
+          cd linux && zip -9 -r ../ShadepiRPG-Linux.zip * && cd ..
           cp android/*.apk ShadepiRPG-Android-Test.apk
           cp source/ShadepiRPG-Godot-Projekt.zip ShadepiRPG-Godot-Projekt.zip
           sha256sum ShadepiRPG-Windows.zip ShadepiRPG-Linux.zip ShadepiRPG-Android-Test.apk ShadepiRPG-Godot-Projekt.zip > SHA256SUMS.txt

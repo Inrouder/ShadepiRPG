@@ -1,5 +1,14 @@
 # Versionshinweise
 
+## v0.72.0 · CodexAI — Rechtehinweise und itch.io-Vorbereitung
+
+- Vollständige Offline-Lizenzen für Godot, beide OFL-Schriften und die CC0-Tonquellen; Autoren und Quellen auch im erweiterten Abspann. Gemeinsames, Deutsch/Englisch bedienbares Credits-Fenster unter Optionen mit Pad-, Tastatur- und Touchbedienung.
+- Alle vier Exporte enthalten die Lizenztexte. Windows-/Linux-/Mac-ZIPs übernehmen zusätzlich den Lizenzordner. Die laufende Engine liefert ihre tatsächlichen Bibliotheksnachweise.
+- Fünf aktive Arasaka-/Militech-Dialog-/Titelstellen in Deutsch/Englisch durch neutrale Konzernbegriffe ersetzt. Originalarchive erhalten. Keine ungeprüfte Grafikänderung oder neue KOBAN-TEC-Storyverbindung.
+- 235 Medienquellen mit SHA-256 und Herkunftsstatus erfasst; Suno-Pro-/Eigentumserklärung des Nutzers dokumentiert. Offene Startbild-Logos, überdeckte Hangar-Quellzeichen und unerreichbare aktuelle Bedingungen ausdrücklich ausgewiesen; keine pauschale rechtliche Freigabe.
+- Gestaltete responsive Seitenvorschau, kopierbare deutsche/englische itch.io-Beschreibung, vorhandene Spielbilder, Theme-/Metadaten und Einrichtungshilfe als reproduzierbares ZIP-Paket. Kostenlose Spielerlaubnis ohne pauschale Freigabe von Story/Grafiken.
+- [Rechtebericht](docs/legal/README.md), [Seitenpaket](docs/itchio/README.md), [Bilder und Prüfungen](docs/rechte-itchio-v072.md). Keine neue Release-Version oder itch.io-Seite veröffentlicht.
+
 ## v0.71.0 – CodexAI: Leicht, Mittel und Schwer · 5. Dezember 2026
 
 - Gespeicherte Schwierigkeitswahl in den gemeinsamen Haupt-/Pausenoptionen; Deutsch/Englisch, Maus, Touch und Controller. Mittel entspricht der bisherigen Balance.

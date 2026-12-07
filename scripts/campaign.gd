@@ -1329,7 +1329,7 @@ func _scene_pact() -> void:
 	await cs.say("RAVENS VERSTECK", "Seine unerschütterliche Entschlossenheit bricht etwas in ihr auf. Die Dämme um ihre Vergangenheit bekommen Risse.")
 	if not cs.alive(ticket): return
 	await cs.lines([
-		["RAVEN", "Mein Vater war Programmierer bei Arasaka. Brillant. Kenzō Moriyama hat ihn beneidet – und meine Eltern ermorden lassen."],
+		["RAVEN", "Mein Vater war Programmierer beim Konzern. Brillant. Kenzō Moriyama hat ihn beneidet – und meine Eltern ermorden lassen."],
 		["RAVEN", "Danach hat er mich jahrelang gefangen gehalten. Ein Spielzeug, das er nach Belieben quälte und brach."],
 		["RAVEN", "Ich bin geflohen und habe meine Identität gelöscht. Chrome Jackal war kein zufälliges Kopfgeld. Er war einer von Kenzōs Bluthunden. Ich habe ihn gejagt, bevor er mich jagen konnte."],
 	])
@@ -1379,7 +1379,7 @@ func _scene_pact() -> void:
 	await cs.wait(0.8)
 	if not cs.alive(ticket): return
 	cs.pose(raven, "idle")
-	await cs.say("RAVEN", "Ich weiß, wo er wohnt. Immerhin war ich jahrelang sein Spielzeug. Der Arasaka-Tower – die Elite wohnt natürlich ganz oben.")
+	await cs.say("RAVEN", "Ich weiß, wo er wohnt. Immerhin war ich jahrelang sein Spielzeug. Der Konzern-Tower – die Elite wohnt natürlich ganz oben.")
 	if not cs.alive(ticket): return
 	cs.end(func(): toast("Towerplan am Terminal prüfen · Aufzug, Dach, Scanner"))
 
@@ -1658,7 +1658,7 @@ func _scene_roof() -> void:
 		shake = 6.0
 		sound("drive_knock")
 	)
-	await cs.say("ARASAKA TOWER / LANDEPLATZ", "Heiße Luft peitscht über die Plattform, das Metall knackt. Der Aerodyne steht.")
+	await cs.say("KONZERN-TOWER / LANDEPLATZ", "Heiße Luft peitscht über die Plattform, das Metall knackt. Der Aerodyne steht.")
 	if not cs.alive(ticket): return
 	# v0.47.0 · ClaudeHelper: Die Kennung wurde schon im Anflug akzeptiert; auf dem Dach
 	# bleibt das Biometrie-Log des Scanners (Roman: Identifikation, Fracht, Biometrie).

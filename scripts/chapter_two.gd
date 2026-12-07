@@ -735,7 +735,7 @@ func _scene_fragment() -> void:
 	cs.pose(player, "idle")
 	cs.pose(raven, "idle")
 	await cs.lines([
-		["MONITORLICHT", "Auf dem Metall spiegelt sich eine eingravierte Seriennummer: Militech Minotaurus XC2534S."],
+		["MONITORLICHT", "Auf dem Metall spiegelt sich eine eingravierte Seriennummer: Minotaurus-Kampfmech XC2534S."],
 		["SHADEPI", "Ich brauche Informationen über den Betreiber dieser Mechs. Seit fünf Jahren suche ich nach Spuren. Jeder, der etwas wusste, hat sich lieber selbst umgebracht, als mit mir zu reden."],
 		["SHADEPI", "Ich bin der letzte Überlebende des Ordens des Weißen Drachen. Ich suche den Schuldigen für das Massaker an meinem Orden."],
 		["RAVEN", "Da du mir geholfen hast, werde ich sehen, was ich für dich tun kann."],
@@ -768,7 +768,7 @@ func _oath_words(cs) -> void:
 		["SHADEPI", "Dein Kreislauf und deine Herzfrequenz sind ungewöhnlich hoch. Was hast du gefunden?"],
 		["RAVEN", "Ich bin auf jemanden gestoßen, den ich selbst verfolge. Oder besser gesagt: dem ich versuche zu entkommen."],
 		["SHADEPI", "Hast du deine Spuren verwischt? Von wem sprichst du?"],
-		["RAVEN", "Ich bin keine Anfängerin! Kenzō Moriyama. Ein hohes Tier bei Arasaka – Finanzen, Spionage, ein sadistischer Mistkerl."],
+		["RAVEN", "Ich bin keine Anfängerin! Kenzō Moriyama. Ein hohes Tier beim Konzern – Finanzen, Spionage, ein sadistischer Mistkerl."],
 		["RAVEN", "Ich weiß nicht, ob er für dein Massaker verantwortlich ist. Aber die Spuren der Minotauren führen direkt zu einem seiner verdeckten Projekte. Ich stehe selbst auf seiner Liste. Bleib lieber weg von ihm."],
 		["SHADEPI", "Ich lasse nicht zu, dass dir etwas geschieht. Was auch immer dir passiert ist – ich werde dich rächen, so wie ich meine Brüder und Schwestern rächen werde."],
 		["SHADEPI", "Ich, Shadepi, der letzte Krieger des Ordens des Weißen Drachen, verspreche dir, sie dafür bezahlen zu lassen."],

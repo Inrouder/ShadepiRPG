@@ -1,0 +1,45 @@
+SHADEPI · ECHOS IN NEON — third-party sound sources
+v0.72.0 · CodexAI · 2026-12-07
+
+Imported recordings: CC0 1.0; full legal text: CC0-1.0.txt.
+Conversions, trimming, layering, pitch and level adjustments are documented in
+tools/audio/import_free_sfx.py. The following names refer to game WAV files.
+Credits are retained for transparency even where CC0 does not require them.
+
+Superpowers Asset Packs — Pixel-boy / Sparklin Labs
+https://github.com/sparklinlabs/superpowers-asset-packs
+Commit e8674a03ab4456802f71f848c4df79eccca23f7a
+License: LICENSE.txt; author and CC0 statement: README.md.
+western-fps-2d: gun-5 → pistol; gun-3 → drive_shot;
+explosion-2 → prop_blast; explosion-1 → drive_explosion;
+impact-1 → hit; woosh-3 + top-down-shooter/sword-2 → slash.
+Imported via the EternityForest/Free-SFX mirror.
+
+Kenney — Impact Sounds / Sci-Fi Sounds
+https://kenney.nl/assets
+Mirrors with CC0 license texts:
+https://github.com/Boyquotes/kenney-impact-sounds-for-godot
+Commit 999dd1684873f8b020a3aa5b26e713da21688924
+https://github.com/Boyquotes/kenney-sci-fi-sounds-for-godot
+Commit c094967fe930c57ddb376f67c75f8aa0296690b7
+impact_punch_heavy_001 → hit; impact_plate_light_002 → prop_hit;
+impact_metal_heavy_003 → prop_metal;
+impact_wood_heavy_001 + impact_plank_medium_002 → prop_wood;
+laser_large_002 → drive_laser; low_frequency_explosion_000 → prop_blast;
+low_frequency_explosion_001 → drive_explosion.
+
+qubodup — 15 vocal male strain/hurt/pain/jump sounds
+https://opengameart.org/content/15-vocal-male-strainhurtpainjump-sounds
+Mirror: https://github.com/novincode/atomcut-library
+Commit 05e318144f9c28716de617f64b4d7b4f66562ad3
+Pack metadata identifies qubodup, the original OpenGameArt page and CC0-1.0.
+slightscream-11 / 02 → enemy_attack_0 / 1;
+12 / 08 / 01 → enemy_hurt_0 / 1 / 2;
+10 / 15 / 05 → enemy_death_0 / 1 / 2.
+The metadata and mirror license declarations were inspected. The original
+OpenGameArt page was not reachable during this audit; no independent matching
+of every output waveform against an original download is asserted.
+
+SYNTHESIZED PROJECT AUDIO
+The other WAVs (hack/electric/neon-loop/calib_*/ambient_*/legacy_* and remaining
+drive_*) come from the project's synthesis tools, not these CC0 source packs.

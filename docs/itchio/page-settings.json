@@ -1,0 +1,20 @@
+{
+  "version": "0.72.0",
+  "author": "CodexAI",
+  "title": "Shadepi · Echos in Neon",
+  "short_description_de": "Ein kostenloses Cyberpunk-Action-RPG über Erinnerung, Vertrauen und den Preis der Rache. Solo oder gemeinsam.",
+  "short_description_en": "A free cyberpunk action RPG about memory, trust and the price of revenge. Play solo or together.",
+  "classification": "Games",
+  "kind": "Downloadable",
+  "pricing": "No payments",
+  "genre": "Role Playing",
+  "development_status": "In development",
+  "tags_suggestions": ["cyberpunk", "pixel-art", "story-rich", "action-rpg", "local-co-op", "hacking", "arcade"],
+  "languages": ["German", "English"],
+  "platforms": ["Windows", "Linux", "macOS", "Android (test APK)"],
+  "ai_disclosure": "AI-assisted image generation and programming; music created by Shadepi with Suno. Tools: ChatGPT, Gemini, Claude, Codex AI. Story, characters, lyrics, art direction and development by Shadepi.",
+  "content_note": "Violence, blood, death, references to abuse, flashing lights and rapid image changes. No official age rating claimed.",
+  "theme": {"background": "#090d16", "panel": "#101725", "text": "#eef3ed", "link_button": "#83e5d4", "accent": "#e5b977"},
+  "publishing_status": "Prepared only; no itch.io page or game release published by this task.",
+  "build_requirement": "Use matching v0.72.0 or later builds after resolving the open items in docs/legal/README.md. Existing v0.69.2 downloads do not contain all advertised features."
+}
