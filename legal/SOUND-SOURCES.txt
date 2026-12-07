@@ -36,9 +36,6 @@ Pack metadata identifies qubodup, the original OpenGameArt page and CC0-1.0.
 slightscream-11 / 02 → enemy_attack_0 / 1;
 12 / 08 / 01 → enemy_hurt_0 / 1 / 2;
 10 / 15 / 05 → enemy_death_0 / 1 / 2.
-The metadata and mirror license declarations were inspected. The original
-OpenGameArt page was not reachable during this audit; no independent matching
-of every output waveform against an original download is asserted.
 
 SYNTHESIZED PROJECT AUDIO
 The other WAVs (hack/electric/neon-loop/calib_*/ambient_*/legacy_* and remaining

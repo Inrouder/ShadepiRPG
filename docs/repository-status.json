@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "0.72.0",
+  "version": "0.72.1",
   "author": "CodexAI",
   "entries": [
     {
@@ -217,15 +217,7 @@
         "scripts/legal_notices.gd",
         "scripts/credits_panel.gd"
       ],
-      "note": "v0.72.0 CodexAI: vollständige Offline-Hinweise und Credits in Optionen; keine pauschale Lizenz über das ganze Spiel."
-    },
-    {
-      "status": "record",
-      "paths": [
-        "docs/legal",
-        "docs/itchio"
-      ],
-      "note": "v0.72.0 CodexAI: Rechteinventar mit offenen Markenpunkten und nicht veröffentlichtes itch.io-Seitenpaket; Dokumentation, keine Laufzeitmedien."
+      "note": "v0.72.1 CodexAI: Mitwirkende und vollständige Offline-Lizenztexte in den Optionen."
     }
   ]
 }

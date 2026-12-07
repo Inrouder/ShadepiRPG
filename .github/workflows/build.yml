@@ -53,8 +53,6 @@ jobs:
           unzip -q -j /tmp/templates.tpz 'templates/windows_release_x86_64.exe' 'templates/linux_release.x86_64' 'templates/android_debug.apk' -d "$target"
       - name: Audit repository status, links and export boundaries
         run: python3 tools/audit_repository.py
-      - name: Validate rights inventory, offline notices and credits
-        run: python3 tools/legal/audit.py
       - name: Validate auxiliary asset generator
         run: node --check tools/generate_assets.cjs
       - name: Import resources

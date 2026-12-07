@@ -24,6 +24,6 @@ Die Dateien wurden nur umgewandelt, gekürzt, geschichtet und ausgepegelt (`tool
 
 Hack-, Kalibrier-, Flug- und Umgebungsgeräusche (`hack`, `electric`, `calib_*`, übrige `drive_*`, `ambient_*`, `legacy_*`) sind weiterhin eigene Synthese dieses Projekts.
 
-## Offline-Nachweise v0.72.0 · CodexAI
+## Hinweise im Spiel · v0.72.1 · CodexAI
 
-[Rechtebericht und gepinnte Quellen](../../docs/legal/README.md), [genaue Dateizuordnung](../../legal/SOUND-SOURCES.txt) und [vollständiger CC0-Text](../../legal/CC0-1.0.txt). Im Spiel unter Optionen → Credits / Lizenzen. Die ursprüngliche CC0-Angabe ist eine Quell-/Mirror-Erklärung, keine neue Garantie über vorgelagerte Rechte. Die sechs Suno-Pro-MP3s sind gesondert dokumentiert und **nicht CC0**.
+[Dateizuordnung und Quellen](../../legal/SOUND-SOURCES.txt) · [vollständiger CC0-Text](../../legal/CC0-1.0.txt). Im Spiel unter Optionen → Credits / Lizenzen. Musik-Credits: Shadepi / Suno; die MP3s gehören nicht zu diesen CC0-Tonquellen.

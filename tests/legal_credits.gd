@@ -1,5 +1,5 @@
 extends SceneTree
-## v0.72.0 · CodexAI. Full texts, real controller input and nested-panel lifecycle.
+## v0.72.1 · CodexAI. Full texts, real controller input and nested-panel lifecycle.
 const Notices = preload("res://scripts/legal_notices.gd")
 const Options = preload("res://scripts/display_panel.gd")
 var checks := 0
@@ -50,7 +50,7 @@ func run():
 	check(options.credits_button.has_focus(), "focus returns to invoking credits button")
 	root.get_node("LanguageSettings").set_language("en")
 	options.credits_button.pressed.emit(); await process_frame
-	check(credits.tabs[0].text == "Projekt & Nutzung" and credits.tabs[0].tr(credits.tabs[0].text) == "Project & Use", "credits headings have English translations")
+	check(credits.tabs[0].text == "Mitwirkende" and credits.tabs[0].tr(credits.tabs[0].text) == "Contributors", "credits headings have English translations")
 	credits.show_section(1)
 	check(credits.body.text.contains("SIL OPEN FONT LICENSE"), "English UI preserves original licenses")
 	options.dismiss()
@@ -59,7 +59,7 @@ func run():
 	if DisplayServer.get_name() != "headless":
 		options.present("raven"); credits.present("raven"); credits.show_section(1)
 		await process_frame; await process_frame; await RenderingServer.frame_post_draw
-		root.get_texture().get_image().save_png("res://docs/previews/credits-licenses-v072.png")
+		root.get_texture().get_image().save_png("res://docs/previews/credits-licenses-v0721.png")
 	options.queue_free()
 	for pair in bindings: InputMap.action_erase_event(pair[0], pair[1])
 	await process_frame

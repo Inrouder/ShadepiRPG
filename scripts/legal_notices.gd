@@ -1,21 +1,21 @@
 extends RefCounted
-## v0.72.0 · CodexAI. Verbatim offline notices plus the running engine's own notices.
+## v0.72.1 · CodexAI. Creation credits and verbatim third-party license notices.
 const FILES := [
-	"PROJECT-USE-NOTICE.txt", "MUSIC-AND-ART.txt", "README.txt", "SOUND-SOURCES.txt",
+	"PROJECT-CREDITS.txt", "README.txt", "SOUND-SOURCES.txt",
 	"OFL-ShadepiPixel-Jersey10.txt", "OFL-Silkscreen.txt", "CC0-1.0.txt",
 	"GODOT-LICENSE.txt", "GODOT-COPYRIGHT.txt"
 ]
-const TITLES := ["Projekt & Nutzung", "Schriften & Ton", "Engine & Bibliotheken"]
+const TITLES := ["Mitwirkende", "Schriften & Ton", "Engine & Bibliotheken"]
 
 static func read_notice(filename: String) -> String:
 	return FileAccess.get_file_as_string("res://legal/" + filename)
 
 static func section(index: int) -> String:
 	if index == 0:
-		return read_notice(FILES[0]) + "\n\n" + read_notice(FILES[1])
+		return read_notice(FILES[0])
 	if index == 1:
 		var result := ""
-		for filename in FILES.slice(2, 7):
+		for filename in FILES.slice(1, 6):
 			result += filename + "\n\n" + read_notice(filename) + "\n\n"
 		return result
 	var result := Engine.get_license_text() + "\n\n"
@@ -30,5 +30,5 @@ static func section(index: int) -> String:
 	var names := licenses.keys()
 	names.sort()
 	for name in names: result += str(name) + "\n\n" + str(licenses[name]) + "\n\n"
-	for filename in FILES.slice(7): result += filename + "\n\n" + read_notice(filename) + "\n\n"
+	for filename in FILES.slice(6): result += filename + "\n\n" + read_notice(filename) + "\n\n"
 	return result

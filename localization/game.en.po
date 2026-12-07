@@ -4346,8 +4346,8 @@ msgid "Vollständige Hinweise: Optionen → Credits / Lizenzen"
 msgstr "Full notices: Options → Credits / Licenses"
 
 #: v0.72.0 CodexAI credits
-msgid "Projekt & Nutzung"
-msgstr "Project & Use"
+msgid "Mitwirkende"
+msgstr "Contributors"
 
 #: v0.72.0 CodexAI credits
 msgid "Schriften & Ton"

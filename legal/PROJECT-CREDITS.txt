@@ -1,0 +1,13 @@
+SHADEPI · ECHOS IN NEON — creation credits
+v0.72.1 · CodexAI
+
+Idea, story, character design, lyrics, illustration and development: Shadepi.
+Image generation: ChatGPT / Gemini / Claude / Shadepi.
+Game implementation: Codex AI / Claude / Shadepi.
+Music: Shadepi / Suno.
+
+Engine: Godot Engine.
+Fonts: ShadepiPixel / Jersey 10 and Silkscreen.
+Sound sources: Kenney, Pixel-boy / Sparklin Labs and qubodup.
+
+Full font, sound and engine notices are available in the other Credits sections.
